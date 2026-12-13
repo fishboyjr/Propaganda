@@ -1,7 +1,8 @@
 /*
  * "Read it to me": reads an example aloud twice with a short pause, like the reader at a
- * tournament, using the browser's built-in voices (Web Speech API). Works offline on most
- * phones and tablets. If the device has no voice, or reading gets stuck, it simply moves on.
+ * tournament. It plays Iris's recorded voice (audio/*.mp3, listed in js/data/audio.js) when
+ * there is a recording, and otherwise uses the device's built-in voices (Web Speech API).
+ * If a recording can't load, it falls back to the device voice; if reading gets stuck, it moves on.
  */
 (function () {
   var synth = window.speechSynthesis || null;
@@ -43,11 +44,88 @@
     return list[0] || null;
   }
 
+  /* ---------- Iris's recorded voice ---------- */
+  var AUDIO = window.AUDIO || {};
+  var player = window.Audio ? new Audio() : null;
+  var blobs = {}, blobOrder = [];     // a few recent recordings kept ready to play
+  var SILENT = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=";
+  if (player) {
+    player.preload = "auto"; player.setAttribute("playsinline", "");
+    // iPhones and iPads only let a page play sound it started from a tap; "warm up" the player on the first tap.
+    var warm = function () {
+      document.removeEventListener("pointerdown", warm, true); document.removeEventListener("keydown", warm, true);
+      if (player.src) return;
+      try { player.src = SILENT; var pr = player.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+    };
+    document.addEventListener("pointerdown", warm, true); document.addEventListener("keydown", warm, true);
+  }
+  function useRecorded() { var v = window.Store ? Store.settings().voice : ""; return !v || v === "iris"; }
+  function recordingFor(id) { return id && AUDIO[id] && player ? "audio/" + AUDIO[id] : null; }
+  function fetchBlob(url) {
+    if (blobs[url]) return Promise.resolve(blobs[url]);
+    return fetch(url).then(function (r) { if (!r.ok) throw new Error("audio " + r.status); return r.blob(); }).then(function (b) {
+      var u = URL.createObjectURL(b); blobs[url] = u; blobOrder.push(url);
+      while (blobOrder.length > 6) { var old = blobOrder.shift(); URL.revokeObjectURL(blobs[old]); delete blobs[old]; }
+      return u;
+    });
+  }
+  function playbackRate() {
+    var r = (window.Store && +Store.settings().rate) || 0.92;
+    return r < 0.86 ? 0.85 : r > 1 ? 1.12 : 1;     // Slow / Normal / Fast
+  }
+
   function stop() {
     run++;
     if (guard) { clearTimeout(guard); guard = null; }
     if (supported()) { try { synth.cancel(); } catch (e) {} }
+    if (player) { try { player.pause(); player.onended = player.onerror = null; } catch (e) {} }
   }
+
+  /* Read an example ({ id, text }) `times` times: the recording if there is one, else the device voice. */
+  function readItem(item, times, onPart, onDone) {
+    var url = useRecorded() ? recordingFor(item.id) : null;
+    if (!url) return readAloud(item.text, times, onPart, onDone);
+    stop();
+    var me = run, k = 0, fellBack = false;
+    function fallback() {               // recording failed: use the device voice instead
+      if (me !== run || fellBack) return; fellBack = true;
+      readAloud(item.text, times - k, function (j) { if (onPart) onPart(j + k); }, onDone);
+    }
+    function finish() { if (me !== run) return; if (guard) { clearTimeout(guard); guard = null; } run++; if (onDone) onDone(); }
+    function arm(seconds) {             // safety net in case "ended" never arrives
+      if (guard) clearTimeout(guard);
+      guard = setTimeout(function () { if (me === run) finish(); }, seconds * 1000);
+    }
+    arm(15);
+    fetchBlob(url).then(function (src) {
+      if (me !== run) return;
+      function once() {
+        if (me !== run) return;
+        if (onPart) onPart(k + 1);
+        player.onended = function () {
+          if (me !== run) return;
+          k++;
+          if (k >= times) return finish();
+          setTimeout(once, 900);
+        };
+        player.onerror = fallback;
+        try {
+          if (player.src !== src) player.src = src;
+          player.currentTime = 0;
+          player.playbackRate = playbackRate();
+          if ("preservesPitch" in player) player.preservesPitch = true;
+          var pr = player.play();
+          if (pr && pr.catch) pr.catch(function () { if (me === run) fallback(); });
+        } catch (e) { fallback(); return; }
+        var dur = isFinite(player.duration) && player.duration > 0 ? player.duration : 30;
+        arm(dur / playbackRate() + 8);
+      }
+      once();
+    }, fallback);
+  }
+  /* Start downloading an example's recording ahead of time (e.g. the next one in a round). */
+  function prefetch(item) { var url = item && useRecorded() ? recordingFor(item.id) : null; if (url) fetchBlob(url).catch(function () {}); }
+  function hasRecordings() { return !!(player && Object.keys(AUDIO).length); }
 
   /* Read text `times` times. onPart(k) is called as reading k (1-based) starts; onDone when finished. */
   function readAloud(text, times, onPart, onDone) {
@@ -89,6 +167,7 @@
   var listeners = [];
   if (supported() && synth.addEventListener) synth.addEventListener("voiceschanged", function () { listeners.forEach(function (f) { f(); }); });
 
-  window.Speak = { supported: supported, read: readAloud, stop: stop, voices: voices, natural: natural, current: function () { return supported() ? pickVoice() : null; },
+  window.Speak = { supported: function () { return supported() || hasRecordings(); }, deviceVoices: supported, hasRecordings: hasRecordings,
+    read: readAloud, readItem: readItem, prefetch: prefetch, stop: stop, voices: voices, natural: natural, current: function () { return supported() ? pickVoice() : null; },
     onVoices: function (f) { listeners.push(f); } };
 })();

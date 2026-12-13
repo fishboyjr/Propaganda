@@ -243,7 +243,7 @@
         st.selected = st.selected === n ? null : n;
         show();
       });
-      on("#readIt", "click", function () { readOnce(it.text); });
+      on("#readIt", "click", function () { readOnce(it); });
       on("#check", "click", function () {
         var ok = st.selected === it.ans;
         Store.record(it.id, ok); if (ok) st.right++;
@@ -253,11 +253,12 @@
       on("#next", "click", function () {
         Speak.stop();
         st.i++; st.selected = null; st.checked = false;
-        if (st.i < items.length) { show(true); if (canSpeak()) readOnce(items[st.i].text); } else done();
+        if (st.i < items.length) { show(true); if (canSpeak()) readOnce(items[st.i]); } else done();
       });
     }
-    function readOnce(text) {
-      Speak.read(text, 1, function () { var s = app.querySelector("#say"); if (s) s.innerHTML = '<span class="wave">🔊</span> Reading&hellip;'; },
+    function readOnce(item) {
+      Speak.prefetch(items[st.i + 1]);
+      Speak.readItem(item, 1, function () { var s = app.querySelector("#say"); if (s) s.innerHTML = '<span class="wave">🔊</span> Reading&hellip;'; },
         function () { var s = app.querySelector("#say"); if (s) s.textContent = ""; });
     }
     function done() {
@@ -273,7 +274,7 @@
       if (perfect) confetti(70);
     }
     show(true);
-    if (canSpeak()) readOnce(items[0].text);
+    if (canSpeak()) readOnce(items[0]);
   }
 
   /* ---------- Review my misses ---------- */
@@ -387,7 +388,7 @@
       on("#lock", "click", function () { finish(); });
       on("#skip", "click", function () { Speak.stop(); startAnswer(); });
       on("#again", "click", function () {
-        Speak.read(q.text, 1, function () { var el = app.querySelector("#say"); if (el) el.innerHTML = '<span class="wave">🔊</span> Reading&hellip;'; },
+        Speak.readItem(q, 1, function () { var el = app.querySelector("#say"); if (el) el.innerHTML = '<span class="wave">🔊</span> Reading&hellip;'; },
           function () { var el = app.querySelector("#say"); if (el) el.textContent = ""; });
       });
       on("#nextq", "click", nextExample);
@@ -396,7 +397,8 @@
       st.phase = "reading"; st.part = 1; show();
       if (!speak) return startAnswer();
       var q = qs[st.qi];
-      Speak.read(q.text, 2, function (k) {
+      Speak.prefetch(qs[st.qi + 1]);
+      Speak.readItem(q, 2, function (k) {
         st.part = k;
         var el = app.querySelector(".listen .status");
         if (el && st.phase === "reading") el.innerHTML = '<span class="wave">🔊</span> Reading ' + (k === 1 ? "once&hellip;" : "a second time&hellip;");
@@ -546,12 +548,13 @@
      from phone to phone; the most natural-sounding ones are listed first. */
   function voiceCard(s) {
     if (!Speak.supported()) return "";
-    var list = Speak.voices(), cur = Speak.current();
+    var list = Speak.voices(), cur = Speak.current(), rec = Speak.hasRecordings();
     var rates = [[0.8, "Slow"], [0.92, "Normal"], [1.05, "Fast"]];
     return '<div class="card" id="voiceCard"><h3>Reading voice</h3>' +
-      (list.length
+      (list.length || rec
         ? '<label class="small muted" for="voice">Voice</label><select id="voice" class="pick">' +
-            '<option value=""' + (s.voice ? "" : " selected") + ">Best available" + (cur && !s.voice ? " (" + esc(cur.name) + ")" : "") + "</option>" +
+            (rec ? '<option value=""' + (s.voice ? "" : " selected") + ">✨ Iris (recorded voice, sounds natural)</option>" : "") +
+            '<option value="' + (rec ? "auto" : "") + '"' + ((rec ? s.voice === "auto" : !s.voice) ? " selected" : "") + ">Best device voice" + (cur ? " (" + esc(cur.name) + ")" : "") + "</option>" +
             '<option value="device"' + (s.voice === "device" ? " selected" : "") + ">Device default (let the device choose)</option>" +
             list.map(function (v) {
               return '<option value="' + esc(v.voiceURI) + '"' + (s.voice === v.voiceURI ? " selected" : "") + ">" + (Speak.natural(v) ? "✨ " : "") + esc(v.name) + " (" + esc(v.lang) + ")</option>";
@@ -566,7 +569,8 @@
       '<p class="small muted" style="margin:6px 0 0">This device is sharing ' + list.length + " English voice" + (list.length === 1 ? "" : "s") + " with the app.</p>" +
       '<p class="small" id="voiceNote" role="status" style="color:var(--accent-2-text);margin:8px 0 0"></p>' +
       '<details style="margin-top:6px"><summary>Want a less robotic voice?</summary><div class="small">' +
-        "<p>The voices come from your device, and what this app can use depends on the device:</p>" +
+        (rec ? "<p><b>Iris's recorded voice</b> (the first choice above) sounds natural on every device. If a recording can't load, for example when you're offline and haven't heard that example before, the app uses a device voice instead.</p>" : "") +
+        "<p>The other voices come from your device, and what this app can use depends on the device:</p>" +
         '<ul class="facts">' +
           "<li><b>iPhone and iPad:</b> Apple lets web pages use only the built-in voices. Voices you download in Settings (Enhanced, Premium) and Siri voices are kept for Apple's own features, so they won't appear here. Try the voices in the list above and pick the one you like best.</li>" +
           "<li><b>Mac:</b> the same applies in Safari: only the built-in voices. In Chrome, try the <i>Google US English</i> voice (needs internet).</li>" +
@@ -627,7 +631,7 @@
     function testVoice() {
       var n = app.querySelector("#voiceNote");
       if (n) n.textContent = "If you can't hear me, check that the volume is up and the phone isn't on silent.";
-      Speak.read("Hi, detective! This is how I will read each example. Listen closely!", 1);
+      Speak.readItem({ id: "greeting", text: "Hi, detective! This is how I will read each example. Listen closely!" }, 1);
     }
     /* Ask "Are you sure?" inside the page instead of a browser pop-up, which some
        app previews and home-screen apps block (they silently answer "no"). */

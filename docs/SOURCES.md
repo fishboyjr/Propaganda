@@ -32,6 +32,21 @@ were not available: the sample round at agloa.org/sample-prop and the online qui
 
 Tournament rounds in the app are mixes of the examples above. They are practice, not official AGLOA rounds.
 
+## Iris's recorded voice
+
+The examples are read aloud from recordings in `audio/`, made with **Chatterbox TTS** (Resemble AI,
+MIT license), an open-source text-to-speech model run offline. Its voice is matched to a short
+reference clip (`tools/audio/voice-reference.wav`) spoken by the **Kokoro** "af_heart" voice
+(Apache 2.0). No real person's voice is copied.
+
+Every recording was checked with speech recognition (OpenAI Whisper, `tools/audio/check_audio.py`):
+the words it heard were compared with the text, and recordings that didn't match were made again.
+Any that still didn't pass are listed in `tools/audio/skip.txt`, and the app reads those with the
+device's own voice. If a recording can't load, the app also falls back to the device voice.
+
+To re-record: `python3 tools/audio/make_audio.py`, check with `tools/audio/check_audio.py`, then
+`python3 tools/audio/make_manifest.py` to update `js/data/audio.js`.
+
 ## How the files are built
 
 `tools/source/` holds the transcribed material. `python3 tools/build_data.py` turns it into
