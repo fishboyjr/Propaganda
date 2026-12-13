@@ -47,13 +47,19 @@ def main():
     only = set(a for a in sys.argv[1:] if not re.match(r"^[\d.]+$", a))
     asr = pipeline("automatic-speech-recognition", model="openai/whisper-small.en", device="cpu")
     report, seen = {}, {}
+    cpath = os.path.join(ROOT, "tools", "audio", "heard.json")  # what Whisper heard, by file, so a run can resume
+    cache = json.load(open(cpath)) if os.path.exists(cpath) else {}
     items = [(i, t) for i, t in load_items() if (not only or i in only)]
     for n, (iid, text) in enumerate(items, 1):
         f = os.path.join(OUT, file_for(text))
         if not os.path.exists(f): continue
         if f in seen: report[iid] = dict(report[seen[f]], same_as=seen[f]); continue
-        a, _ = librosa.load(f, sr=16000, mono=True)
-        heard = asr(a.astype(np.float32), chunk_length_s=30)["text"].strip()
+        name = os.path.basename(f)
+        if name in cache: heard = cache[name]
+        else:
+            a, _ = librosa.load(f, sr=16000, mono=True)
+            heard = cache[name] = asr(a.astype(np.float32), chunk_length_s=30)["text"].strip()
+            json.dump(cache, open(cpath, "w"), ensure_ascii=False)
         e = wer(text, heard)
         report[iid] = {"wer": round(e, 3), "heard": heard, "text": text}
         seen[f] = iid

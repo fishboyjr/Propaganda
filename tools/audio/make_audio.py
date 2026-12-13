@@ -39,6 +39,8 @@ def load_items():
 def speech_text(t):
     """Small fixes so the reader says things the way a person would."""
     t = re.sub(r"^(TV |Radio |Magazine |Newspaper |Billboard |Television )?[Aa]d( for [^:]{1,60})?:", lambda m: m.group(0)[:-1] + ".", t)
+    # A long run of capital letters gets spelled out letter by letter, so read it as normal words.
+    t = re.sub(r"\b[A-Z][A-Z’']+(?:\s+[A-Z][A-Z’']*){3,}\b", lambda m: m.group(0)[0] + m.group(0)[1:].lower(), t)
     return t
 
 
@@ -50,7 +52,11 @@ def file_for(text):
 def chunks(text):
     """Lines, then sentences, packed into pieces of at most ~280 characters."""
     out = []
+    # The model sometimes stops where a quote opens, so a quote starts its own piece.
+    lines = []
     for line in speech_text(text).split("\n"):
+        lines += [p for p in re.split(r"(?<=[:,.])\s+(?=[“\"])", line) if p.strip()]
+    for line in lines:
         sents = re.findall(r"[^.!?]+[.!?]+[\"”’')]*\s*|[^.!?]+$", line) or [line]
         cur = ""
         for s in sents:
@@ -81,7 +87,8 @@ def main():
         parts = []
         for piece, eol in chunks(text):
             torch.manual_seed(seed)
-            w = model.generate(piece, exaggeration=0.4, cfg_weight=0.5)
+            # Quote marks aren't spoken, and a piece that starts with one can come out garbled.
+            w = model.generate(re.sub(r"[“”\"]", "", piece).strip(), exaggeration=0.4, cfg_weight=0.5)
             parts += [w, torch.zeros(1, int(model.sr * (0.55 if eol else 0.3)))]
         wav = torch.cat(parts[:-1], dim=1)
         with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
