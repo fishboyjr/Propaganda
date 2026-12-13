@@ -561,7 +561,9 @@
       '<div class="small muted">Speed</div><div class="seg three" role="group" aria-label="Reading speed">' + rates.map(function (r) {
         return '<button type="button" data-rate="' + r[0] + '" aria-pressed="' + (Math.abs((+s.rate || 0.92) - r[0]) < 0.01) + '">' + r[1] + "</button>";
       }).join("") + "</div>" +
-      '<div class="row" style="padding-top:10px"><button class="btn secondary small" id="testVoice">Test the voice</button></div>' +
+      '<div class="row" style="padding-top:10px"><button class="btn secondary small" id="testVoice">Test the voice</button>' +
+        '<button class="btn secondary small" id="refreshVoices">Refresh voice list</button></div>' +
+      '<p class="small muted" style="margin:6px 0 0">This device is sharing ' + list.length + " English voice" + (list.length === 1 ? "" : "s") + " with the app. Just downloaded one? Close the app fully and reopen it (or restart the device) so it shows up.</p>" +
       '<p class="small" id="voiceNote" role="status" style="color:var(--accent-2-text);margin:8px 0 0"></p>' +
       '<details style="margin-top:6px"><summary>Want a less robotic voice?</summary><div class="small">' +
         "<p>The voice comes from your device, and most devices can download much better ones for free. After downloading, close and reopen this app, then pick the new voice above.</p>" +
@@ -618,6 +620,11 @@
     on("#voice", "change", function (e) { Store.set("voice", e.target.value); testVoice(); });
     on("[data-rate]", "click", function (e) { Store.set("rate", +e.currentTarget.getAttribute("data-rate")); settings(""); testVoice(); });
     on("#testVoice", "click", testVoice);
+    on("#refreshVoices", "click", function () {
+      Sound.tap();
+      try { window.speechSynthesis.getVoices(); } catch (e) {}
+      setTimeout(function () { settings(""); var n = app.querySelector("#voiceNote"); if (n) n.textContent = "Voice list refreshed."; }, 400);
+    });
     function testVoice() {
       var n = app.querySelector("#voiceNote");
       if (n) n.textContent = "If you can't hear me, check that the volume is up and the phone isn't on silent.";
