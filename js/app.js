@@ -604,10 +604,13 @@
     on("#timer", "change", function (e) { Store.set("timer", e.target.checked); Sound.tap(); });
     on("#sound", "change", function (e) { Store.set("sound", e.target.checked); if (e.target.checked) Sound.correct(6); });
     on("#test", "click", function () {
-      Sound.correct(6);
-      // No pop-up dialogs: some app previews and home-screen apps block them.
+      // Say on the page what happened (no pop-up dialogs: some app previews and home-screen apps block them).
       var n = app.querySelector("#soundNote");
-      if (n) n.textContent = Store.settings().sound ? "" : "Sound is off. Turn on Sound effects first.";
+      var msg = !Store.settings().sound ? "Sound is off. Turn on Sound effects first."
+        : !Sound.available() ? "Sorry, this browser can't play sound effects."
+        : "🔊 Playing a test sound. Can't hear it? Turn the volume up. On an iPhone or iPad, also check that the silent switch is off.";
+      if (Store.settings().sound) Sound.correct(6);
+      if (n) n.textContent = msg;
     });
     on("[data-level]", "click", function (e) { Sound.tap(); Store.set("level", e.currentTarget.getAttribute("data-level")); settings(""); });
     on("#voice", "change", function (e) { Store.set("voice", e.target.value); testVoice(); });
