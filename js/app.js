@@ -563,17 +563,16 @@
       }).join("") + "</div>" +
       '<div class="row" style="padding-top:10px"><button class="btn secondary small" id="testVoice">Test the voice</button>' +
         '<button class="btn secondary small" id="refreshVoices">Refresh voice list</button></div>' +
-      '<p class="small muted" style="margin:6px 0 0">This device is sharing ' + list.length + " English voice" + (list.length === 1 ? "" : "s") + " with the app. Just downloaded one? Close the app fully and reopen it (or restart the device) so it shows up.</p>" +
+      '<p class="small muted" style="margin:6px 0 0">This device is sharing ' + list.length + " English voice" + (list.length === 1 ? "" : "s") + " with the app.</p>" +
       '<p class="small" id="voiceNote" role="status" style="color:var(--accent-2-text);margin:8px 0 0"></p>' +
       '<details style="margin-top:6px"><summary>Want a less robotic voice?</summary><div class="small">' +
-        "<p>The voice comes from your device, and most devices can download much better ones for free. After downloading, close and reopen this app, then pick the new voice above.</p>" +
-        "<p><b>Siri voices</b> (like Siri Voice 4) can't be used here: Apple lets only its own features use them, not web pages. The <i>Premium</i> voices below sound almost as good.</p>" +
+        "<p>The voices come from your device, and what this app can use depends on the device:</p>" +
         '<ul class="facts">' +
-          "<li><b>iPhone or iPad:</b> Settings &rarr; Accessibility &rarr; Read &amp; Speak &rarr; Voices &rarr; English. Tap a voice, such as Ava, Zoe or Evan, then tap the download (cloud) button next to its <i>Enhanced</i> or <i>Premium</i> version. These are big downloads (100&nbsp;MB or more), so use Wi-Fi. On iOS/iPadOS 18 or earlier, <i>Read &amp; Speak</i> is called <i>Spoken Content</i>.</li>" +
-          "<li><b>Mac:</b> System Settings &rarr; Accessibility &rarr; Read &amp; Speak. Click the &#9432; button next to <i>System voice</i>, choose English, and click an <i>Enhanced</i> or <i>Premium</i> voice to download it. Safari uses it. (On macOS 15 or earlier, this is under <i>Spoken Content</i>.)</li>" +
-          "<li><b>Android:</b> Settings &rarr; search for <i>Text-to-speech</i>. Choose <i>Speech Services by Google</i>, then install English voice data and pick a voice.</li>" +
+          "<li><b>iPhone and iPad:</b> Apple lets web pages use only the built-in voices. Voices you download in Settings (Enhanced, Premium) and Siri voices are kept for Apple's own features, so they won't appear here. Try the voices in the list above and pick the one you like best.</li>" +
+          "<li><b>Mac:</b> the same applies in Safari: only the built-in voices. In Chrome, try the <i>Google US English</i> voice (needs internet).</li>" +
+          "<li><b>Android:</b> Settings &rarr; search for <i>Text-to-speech</i>. Choose <i>Speech Services by Google</i>, then install English voice data and pick a voice. Close and reopen this app afterward.</li>" +
           "<li><b>Windows:</b> open this app in <b>Microsoft Edge</b>. It has natural voices, like <i>Microsoft Ava Online (Natural)</i>, while you're online.</li>" +
-          "<li><b>Chrome on a computer or Chromebook:</b> try the <i>Google US English</i> or <i>Google UK English</i> voices (they need internet).</li>" +
+          "<li><b>Chromebook:</b> try the <i>Google US English</i> or <i>Google UK English</i> voices (they need internet).</li>" +
         "</ul></div></details></div>";
   }
   function settings(notice) {
