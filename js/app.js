@@ -20,7 +20,7 @@
     if (!keepScroll) window.scrollTo(0, 0);
   }
   function on(sel, ev, fn) { Array.prototype.forEach.call(app.querySelectorAll(sel), function (el) { el.addEventListener(ev, fn); }); }
-  function bestFor(sec) { return Store.rounds().filter(function (x) { return x.sec === sec; }).reduce(function (m, x) { return Math.max(m, x.score); }, null); }
+  function bestFor(sec) { var lv = E.level(); return Store.rounds().filter(function (x) { return x.sec === sec && (x.level || "em") === lv; }).reduce(function (m, x) { return Math.max(m, x.score); }, null); }
   function signed(n) { return (n > 0 ? "+" : n < 0 ? "&minus;" : "") + Math.abs(n); }
   function canSpeak() { return Store.settings().speak && Speak.supported(); }
 
@@ -143,7 +143,8 @@
     var sec = section(), S = E.bySec[sec], missed = E.missedItems(sec).length, best = bestFor(sec);
     render(
       '<div class="hello"><h1>Hi, detective!</h1>' +
-        '<p class="muted" style="margin:0">Propaganda &middot; 2026-27 sections <b>A, C, D and E</b></p></div>' +
+        '<p class="muted" style="margin:0">Propaganda &middot; 2026-27 sections <b>A, C, D and E</b></p>' +
+        '<p class="small" style="margin:4px 0 0">Level: <a href="#/settings">' + E.LEVELS[E.level()].name + "</a></p></div>" +
       iris(pick(IRIS.hello)) +
       (best != null ? '<p><span class="chip">🔥 Best round in Section ' + sec + ": " + best + "</span></p>" : "") +
       sectionPicker() +
@@ -160,7 +161,7 @@
   }
 
   /* ---------- Practice sets ---------- */
-  function setsOf(sec) { return E.SETS.filter(function (s) { return s.sec === sec; }); }
+  function setsOf(sec) { var lv = E.level(); return E.SETS.filter(function (s) { return s.sec === sec && (s.level !== "js" || lv === "js"); }); }
   function drillsMenu() {
     var sec = section();
     function row(href, id, title, sub, items) {
@@ -171,7 +172,10 @@
     render(
       '<h1>Practice Sets</h1>' + sectionPicker() + '<div style="height:14px"></div>' +
       '<div class="sheetlist">' +
-        setsOf(sec).map(function (s) { return row("#/drill/" + s.id, s.id, s.title, "20 examples", E.itemsOf({ set: s.id })); }).join("") +
+        setsOf(sec).map(function (s) {
+          var its = E.itemsOf({ set: s.id });
+          return row("#/drill/" + s.id, s.level === "js" ? "J/S" : s.id, s.title, its.length + " examples", its);
+        }).join("") +
         row("#/drill/G" + sec, "📖", "Definitive Guide examples", E.itemsOf({ set: "G" + sec }).length + " examples", E.itemsOf({ set: "G" + sec })) +
       "</div>" +
       '<h2 style="margin-top:20px">Practice one technique</h2><div class="tlist">' +
@@ -203,7 +207,7 @@
     } else {
       var s = E.setById[which];
       if (!s) return notFound();
-      sec = s.sec; items = E.shuffle(E.itemsOf({ set: s.id })); title = "Section " + sec + ": " + s.title;
+      sec = s.sec; items = E.shuffle(E.itemsOf({ set: s.id })).slice(0, 20); title = "Section " + sec + ": " + s.title;
     }
     if (!items.length) {
       render('<h1>' + esc(title) + "</h1>" + iris(isReview ? "No misses here. Nice work!" : "Nothing here yet. Pick another one!", isReview ? "cheer" : "oops") +
@@ -439,7 +443,7 @@
         else if (x.pick !== x.q.ans) by.wrong++;
         else by[x.conf || "plain"]++;
       });
-      Store.addRound({ t: Date.now(), sec: sec, score: st.total, max: max, by: by });
+      Store.addRound({ t: Date.now(), sec: sec, level: E.level(), score: st.total, max: max, by: by });
       var record = prevBest != null && st.total > prevBest;
       var k = rankIndex(st.total), next = RANKS[k + 1];
       var missed = st.log.filter(function (x) { return x.pick !== x.q.ans; });
@@ -509,7 +513,7 @@
     var tapes = ["40%", "18%", "64%"], ti = 0;
     function tape() { return '<span class="tape" style="left:' + tapes[ti++ % 3] + '"></span>'; }
     function list(xs) {
-      return '<ul class="facts">' + xs.map(function (x) { return "<li>" + esc(x.text) + (x.why ? '<span class="why">' + esc(x.why) + "</span>" : "") + "</li>"; }).join("") + "</ul>";
+      return '<ul class="facts">' + xs.map(function (x) { return "<li>" + (x.js ? '<span class="badge">J/S</span> ' : "") + esc(x.text) + (x.why ? '<span class="why">' + esc(x.why) + "</span>" : "") + "</li>"; }).join("") + "</ul>";
     }
     function more(xs, label) {
       if (!xs.length) return "";
@@ -528,6 +532,9 @@
         (t.ex ? '<h3>Example</h3><blockquote>' + esc(t.ex) + "</blockquote>" : "") +
         (n === 0 ? "<p style=\"margin:0\">At a tournament, some examples use none of the section's techniques. Then the answer is <b>0</b>. These examples often sound a lot like a technique, so listen carefully!</p>" : "") +
       "</div>" +
+      (E.level() === "js" && sec === "E" && n === 8 ? '<div class="card">' + tape() + '<h3>Forms of reasoning <span class="stamp">JUNIOR/SENIOR</span></h3>' +
+        "<p>In Junior and Senior Divisions, some Section E examples are short arguments. If the argument follows one of these four correct forms, the answer is <b>0 No Technique</b>. If it doesn't follow from the reasons, the answer is <b>8 Non Sequitur</b>.</p>" +
+        '<ul class="facts">' + E.FORMS.map(function (f) { return "<li><b>" + esc(f.name) + "</b>: " + esc(f.form) + '<span class="why">' + esc(f.ex) + "</span></li>"; }).join("") + "</ul></div>" : "") +
       more(guide, "From the Definitive Guide") +
       more(practice, "From the practice sets") +
       (exs.length ? '<a class="btn block" href="#/drill/t-' + sec + "-" + n + '">Practice this technique &rarr;</a>' : "")
@@ -535,6 +542,36 @@
   }
 
   /* ---------- Settings ---------- */
+  /* Voice choice for "Read it to me". The voices come from the device, so the list differs
+     from phone to phone; the most natural-sounding ones are listed first. */
+  function voiceCard(s) {
+    if (!Speak.supported()) return "";
+    var list = Speak.voices(), cur = Speak.current();
+    var rates = [[0.8, "Slow"], [0.92, "Normal"], [1.05, "Fast"]];
+    return '<div class="card" id="voiceCard"><h3>Reading voice</h3>' +
+      (list.length
+        ? '<label class="small muted" for="voice">Voice</label><select id="voice" class="pick">' +
+            '<option value=""' + (s.voice ? "" : " selected") + ">Best available" + (cur && !s.voice ? " (" + esc(cur.name) + ")" : "") + "</option>" +
+            list.map(function (v) {
+              return '<option value="' + esc(v.voiceURI) + '"' + (s.voice === v.voiceURI ? " selected" : "") + ">" + (Speak.natural(v) ? "✨ " : "") + esc(v.name) + " (" + esc(v.lang) + ")</option>";
+            }).join("") + "</select>" +
+            '<p class="small muted" style="margin:4px 0 10px">✨ marks voices that usually sound more natural.</p>'
+        : '<p class="small muted">Looking for voices on this device&hellip;</p>') +
+      '<div class="small muted">Speed</div><div class="seg three" role="group" aria-label="Reading speed">' + rates.map(function (r) {
+        return '<button type="button" data-rate="' + r[0] + '" aria-pressed="' + (Math.abs((+s.rate || 0.92) - r[0]) < 0.01) + '">' + r[1] + "</button>";
+      }).join("") + "</div>" +
+      '<div class="row" style="padding-top:10px"><button class="btn secondary small" id="testVoice">Test the voice</button></div>' +
+      '<p class="small" id="voiceNote" role="status" style="color:var(--accent-2-text);margin:8px 0 0"></p>' +
+      '<details style="margin-top:6px"><summary>Want a less robotic voice?</summary><div class="small">' +
+        "<p>The voice comes from your device, and most devices can download much better ones for free. After downloading, close and reopen this app, then pick the new voice above.</p>" +
+        '<ul class="facts">' +
+          "<li><b>iPhone or iPad:</b> Settings &rarr; Accessibility &rarr; Spoken Content &rarr; Voices &rarr; English. Download a voice marked <i>Enhanced</i> or <i>Premium</i> (for example Ava, Zoe or Evan).</li>" +
+          "<li><b>Mac:</b> System Settings &rarr; Accessibility &rarr; Spoken Content &rarr; System voice &rarr; Manage Voices. Download an <i>Enhanced</i> or <i>Premium</i> English voice. Safari uses it.</li>" +
+          "<li><b>Android:</b> Settings &rarr; search for <i>Text-to-speech</i>. Choose <i>Speech Services by Google</i>, then install English voice data and pick a voice.</li>" +
+          "<li><b>Windows:</b> open this app in <b>Microsoft Edge</b>. It has natural voices, like <i>Microsoft Ava Online (Natural)</i>, while you're online.</li>" +
+          "<li><b>Chrome on a computer or Chromebook:</b> try the <i>Google US English</i> or <i>Google UK English</i> voices (they need internet).</li>" +
+        "</ul></div></details></div>";
+  }
   function settings(notice) {
     var s = Store.settings();
     var rounds = Store.rounds().length, facts = Object.keys(Store.allFacts()).length;
@@ -544,14 +581,18 @@
     }
     render(
       '<h1>Settings</h1>' +
+      '<div class="card"><h3>Level</h3><div class="seg two" role="group" aria-label="Level">' +
+        ["em", "js"].map(function (k) {
+          return '<button type="button" data-level="' + k + '" aria-pressed="' + (E.level() === k) + '">' + E.LEVELS[k].name + "<small>" + (k === "em" ? "Divisions" : "Divisions: harder") + "</small></button>";
+        }).join("") + "</div>" +
+        '<p class="small muted" style="margin:8px 0 0">AGLOA plays Propaganda at two levels. <b>Elementary &amp; Middle</b> is for younger players. <b>Junior &amp; Senior</b> adds the Guide examples marked "Junior/Senior Only" and, in Section E, arguments to check with the four forms of reasoning.</p></div>' +
       '<div class="card">' +
         sw("speak", s.speak, "🗣️ Read it to me", Speak.supported() ? "Each example is read aloud twice, like at a tournament. The 30 seconds start after the second reading."
           : "This device can't read aloud, so examples are shown on screen only.") +
         sw("timer", s.timer, "⏱️ 30-second timer", "Each example in a tournament round gets 30 seconds, like a real round. Turn off to take as long as you like.") +
         sw("sound", s.sound, "🔊 Sound effects", "Stamps, cheers and page flips.") +
-        '<div class="row" style="padding-top:10px">' + (Speak.supported() ? '<button class="btn secondary small" id="testVoice">Test the voice</button>' : "") +
-          '<button class="btn secondary small" id="test">Test the sound</button></div><p class="small" id="soundNote" role="status" style="color:var(--accent-2-text);margin:8px 0 0"></p>' +
-      "</div>" +
+        '<div class="row" style="padding-top:10px"><button class="btn secondary small" id="test">Test the sound</button></div><p class="small" id="soundNote" role="status" style="color:var(--accent-2-text);margin:8px 0 0"></p>' +
+      "</div>" + voiceCard(s) +
       '<div class="card"><span class="tape" style="left:64%"></span><h3>Your progress</h3><p>' + facts + " examples practiced, " + rounds + ' rounds played. Progress is saved only on this device.</p>' +
         '<div id="resetArea"><div class="row"><button class="btn secondary" id="resetMisses"' + (misses ? "" : " disabled") + ">Reset my misses" + (misses ? " (" + misses + ")" : "") + "</button>" +
         '<button class="btn secondary" id="reset">Reset my progress</button></div></div>' +
@@ -568,11 +609,15 @@
       var n = app.querySelector("#soundNote");
       if (n) n.textContent = Store.settings().sound ? "" : "Sound is off. Turn on Sound effects first.";
     });
-    on("#testVoice", "click", function () {
-      var n = app.querySelector("#soundNote");
+    on("[data-level]", "click", function (e) { Sound.tap(); Store.set("level", e.currentTarget.getAttribute("data-level")); settings(""); });
+    on("#voice", "change", function (e) { Store.set("voice", e.target.value); testVoice(); });
+    on("[data-rate]", "click", function (e) { Store.set("rate", +e.currentTarget.getAttribute("data-rate")); settings(""); testVoice(); });
+    on("#testVoice", "click", testVoice);
+    function testVoice() {
+      var n = app.querySelector("#voiceNote");
       if (n) n.textContent = "If you can't hear me, check that the volume is up and the phone isn't on silent.";
-      Speak.read("Hi, detective! This is how I will read each example.", 1);
-    });
+      Speak.read("Hi, detective! This is how I will read each example. Listen closely!", 1);
+    }
     /* Ask "Are you sure?" inside the page instead of a browser pop-up, which some
        app previews and home-screen apps block (they silently answer "no"). */
     function ask(question, yesLabel, action, done) {
@@ -601,7 +646,8 @@
       '<div class="card"><span class="tape"></span><h3>How PROPAGANDA is played</h3>' +
         "<p>Propaganda is about spotting the tricks people use to persuade us: in ads, speeches and everyday talk. A reader reads an example twice. Then you have 30 seconds to mark which technique it uses, or 0 for No Technique.</p>" +
         "<p>You also mark how sure you are. <b>BOLD</b> scores +4 if right and &minus;2 if wrong. <b>Cautious</b> scores +2 if right and 0 if wrong. Marking neither scores +2 or &minus;2, and no answer in time is &minus;2.</p>" +
-        '<p style="margin:0">A round has 9 examples, all from one section, so the best score is 36. In 2026-27 the sections are <b>A</b> (Self-Deception), <b>C</b> (Irrelevance), <b>D</b> (Exploitation) and <b>E</b> (Form).</p></div>' +
+        '<p style="margin:0">A round has 9 examples, all from one section, so the best score is 36. In 2026-27 the sections are <b>A</b> (Self-Deception), <b>C</b> (Irrelevance), <b>D</b> (Exploitation) and <b>E</b> (Form).</p>' +
+        '<p style="margin:.8em 0 0">There are two levels. <b>Elementary &amp; Middle</b> Divisions hear one-answer examples. <b>Junior &amp; Senior</b> Divisions also get harder examples, arguments to check with the forms of reasoning, pictures, videos and examples with two answers. This app has the first two Junior/Senior parts; choose your level in <a href="#/settings">Settings</a>.</p></div>' +
       '<div class="card"><span class="tape" style="left:20%"></span><h3>Where the examples come from</h3><p>All content comes from the Academic Games Leagues of America (AGLOA):</p><ul class="facts">' +
         '<li><a href="https://agloa.org/prop-docs/" target="_blank" rel="noopener">Propaganda Rules and Documents</a>: the 2026-27 rules and <i>Propaganda: The Definitive Guide</i>.</li>' +
         "<li>AGLOA's Propaganda learning guides: the technique explanations and the practice sessions for each section.</li></ul>" +
@@ -647,6 +693,8 @@
   }
   window.addEventListener("resize", measureTopbar);
   measureTopbar();
+
+  Speak.onVoices(function () { if (/^#\/settings/.test(location.hash) && !document.querySelector("#resetArea .feedback")) settings(""); });
 
   window.addEventListener("hashchange", route);
   route();

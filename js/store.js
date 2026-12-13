@@ -2,9 +2,9 @@
 (function () {
   var KEY = "agp-propaganda-v1";
   var defaults = {
-    settings: { section: "A", timer: true, sound: true, speak: true },
+    settings: { section: "A", level: "em", timer: true, sound: true, speak: true, voice: "", rate: 0.92 },
     facts: {},      // example id -> { r: rightCount, w: wrongCount, last: 1|0, t: timestamp }
-    rounds: []      // { t, sec, score, max, by: { bold: n, cautious: n, plain: n, wrong: n, late: n } }
+    rounds: []      // { t, sec, level, score, max, by: { bold: n, cautious: n, plain: n, wrong: n, late: n } }
   };
   var mem = null;
 

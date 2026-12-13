@@ -15,11 +15,30 @@
     var parts = String(text).replace(/\s+/g, " ").match(/[^.!?]+[.!?]+["”’')]*\s*|[^.!?]+$/g) || [text];
     return parts.map(function (s) { return s.trim(); }).filter(Boolean);
   }
+  /* Rank voices so the most natural-sounding ones come first. Phones and computers come with
+     very different voices; the "natural", "enhanced" and "premium" ones sound far less robotic. */
+  var ROBOTIC = /espeak|compact|eloquence|novelty|albert|bad news|bahh|bells|boing|bubbles|cellos|deranged|good news|hysterical|jester|organ|superstar|trinoids|whisper|wobble|zarvox|\bfred\b|junior|ralph|kathy|princess|grandma|grandpa|rocko|shelley|\bflo\b|eddy|reed|sandy/i;
+  function quality(v) {
+    var n = v.name || "", q = 0;
+    if (/natural|neural|premium|enhanced|wavenet|studio|journey/i.test(n)) q += 100;
+    if (/online/i.test(n)) q += 40;
+    if (/^google/i.test(n)) q += 60;
+    if (/\b(samantha|ava|allison|susan|zoe|evan|nathan|joelle|noelle|karen|daniel|moira|tessa|serena|aria|jenny|guy|libby|sonia|natasha|emma|andrew|brian|michelle)\b/i.test(n)) q += 30;
+    if (/^en[-_]us/i.test(v.lang)) q += 8; else if (/^en[-_](gb|au|ca|ie|nz)/i.test(v.lang)) q += 5;
+    if (ROBOTIC.test(n)) q -= 120;
+    return q;
+  }
+  function natural(v) { return quality(v) >= 60; }
+  function voices() {
+    if (!supported()) return [];
+    var vs = (synth.getVoices() || []).filter(function (v) { return /^en([-_]|$)/i.test(v.lang); });
+    return vs.sort(function (a, b) { return quality(b) - quality(a) || a.name.localeCompare(b.name); });
+  }
+  /* The voice chosen in Settings, or the best one available. */
   function pickVoice() {
-    var vs = synth.getVoices() || [];
-    var en = vs.filter(function (v) { return /^en(-|_|$)/i.test(v.lang); });
-    var local = en.filter(function (v) { return v.localService; });
-    return (local[0] || en[0] || null);
+    var want = (window.Store && Store.settings().voice) || "", list = voices();
+    for (var i = 0; i < list.length; i++) if (list[i].voiceURI === want || list[i].name === want) return list[i];
+    return list[0] || null;
   }
 
   function stop() {
@@ -55,7 +74,7 @@
       var u = new SpeechSynthesisUtterance(list[i++]);
       if (voice) u.voice = voice;
       u.lang = voice ? voice.lang : "en-US";
-      u.rate = 0.92;
+      u.rate = (window.Store && +Store.settings().rate) || 0.92;
       u.onend = function () { next(); };
       u.onerror = function () { next(); };
       synth.speak(u);
@@ -64,8 +83,10 @@
     next();
   }
 
-  // Voices load in the background on some browsers.
-  if (supported() && synth.addEventListener) synth.addEventListener("voiceschanged", function () {});
+  // Voices load in the background on some browsers; let the page know when the list changes.
+  var listeners = [];
+  if (supported() && synth.addEventListener) synth.addEventListener("voiceschanged", function () { listeners.forEach(function (f) { f(); }); });
 
-  window.Speak = { supported: supported, read: readAloud, stop: stop };
+  window.Speak = { supported: supported, read: readAloud, stop: stop, voices: voices, natural: natural, current: function () { return supported() ? pickVoice() : null; },
+    onVoices: function (f) { listeners.push(f); } };
 })();

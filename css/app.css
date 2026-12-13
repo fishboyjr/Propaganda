@@ -116,6 +116,11 @@ main { outline: none; }
 .seg button { border: 0; background: transparent; padding: 6px 2px 4px; border-radius: 7px; cursor: pointer; font: 1.35rem/1 var(--hand); min-width: 0; }
 .seg button small { display: block; font: 700 .66rem/1.1 var(--body); opacity: .8; margin-top: 2px; overflow-wrap: anywhere; }
 .seg button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.seg.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.seg.two button { font-size: 1.2rem; padding: 7px 4px 5px; }
+.seg.three { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 360px; margin-top: 2px; }
+.seg.three button { font-size: 1.2rem; }
+select.pick { display: block; width: 100%; max-width: 480px; font: 700 1rem var(--body); color: var(--ink); background: var(--card); border: 2px solid var(--ink); border-radius: 8px; padding: 8px; margin-top: 2px; }
 
 /* ---------- home menu ---------- */
 .menu { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; margin-top: 16px; }
@@ -197,6 +202,8 @@ main { outline: none; }
 .example { font-size: 1.12rem; font-weight: 700; line-height: 1.45; margin: 0 0 6px; white-space: pre-line; }
 .example.now { animation: slidein .35s ease-out; }
 .exnum { font: 1.3rem/1 var(--hand); color: var(--accent); margin-bottom: 4px; display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.exnum > span:first-child { white-space: nowrap; }
+.exnum .src { text-align: right; }
 .src { color: var(--muted); font: 800 .7rem var(--body); text-transform: uppercase; letter-spacing: .04em; }
 .listen { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
 .listen .status { font: 1.15rem/1.1 var(--hand); color: var(--accent-2-text); flex: 1; min-width: 140px; }

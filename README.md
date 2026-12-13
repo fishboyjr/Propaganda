@@ -5,7 +5,8 @@ for Elementary and Middle Division players (ages about 8-11). Iris the detective
 
 - **Tournament Round**: 9 examples from one section, read aloud twice, 30 seconds, pick 0-10 and BOLD or Cautious, scored like a real round (best 36).
 - **Practice Sets**: AGLOA's practice examples with explanations, plus Definitive Guide examples and one-technique drills.
-- **Quick Mix**, **Review My Misses**, **Study the Techniques**, **Settings** (read-aloud, timer, sound, resets).
+- **Quick Mix**, **Review My Misses**, **Study the Techniques**, **Settings** (level, read-aloud voice and speed, timer, sound, resets).
+- **Levels**: Elementary & Middle (default) or Junior & Senior, which adds AGLOA's Junior/Senior-only examples and the Section E forms of reasoning.
 
 Progress is saved only on the device (localStorage). No accounts, no tracking. Works offline once loaded.
 

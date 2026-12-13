@@ -11,10 +11,21 @@ This page is for adults only; the app itself never mentions answer keys or corre
 | Technique names and numbers | *Propaganda Technique List* (PropagandaTechniqueList.pdf) |
 | "In short", "What it means" and the example on each Study page | AGLOA learning guides: *Section A/C/D/E Techniques Explained* (public Google Docs linked from agloa.org) |
 | Practice Sets 1-3 for each section (240 examples with explanations) | AGLOA learning guides: *Section X Practice Session #2, #3 and #4 Examples Explained* (A.4, A.6, A.7, C.3, C.5, C.6, D.3, D.5, D.6, E.3, E.5, E.6) |
-| "From the Definitive Guide" examples (247, including 50 No Technique examples) | *Propaganda: The Definitive Guide* (2019 edition: 2019PropGuidelinesSecA/C/D/E.pdf) |
+| "From the Definitive Guide" examples (246 for Elementary & Middle, plus 8 marked "Junior/Senior Only") | *Propaganda: The Definitive Guide* (2019 edition: 2019PropGuidelinesSecA/C/D/E.pdf) |
+| Forms of Reasoning (Junior & Senior level, Section E: 66 examples) | *Non Sequitur ORAL Practice Examples* and *Non Sequitur WRITTEN Practice Examples* with their answer key; the four forms from the Guide's "Expansion of Non Sequitur Technique" |
 
-Examples the Guide marks "Junior/Senior Only", visual examples, two-answer examples, the Non Sequitur
-forms of reasoning and videos are left out, because Elementary and Middle Divisions don't play them.
+## Levels
+
+AGLOA plays Propaganda at two levels: **Elementary/Middle** and **Junior/Senior** (rules PT11 and PT16,
+and the Guide's "Junior/Senior Only" notes). The documents don't give grade ranges for the divisions
+(academicgames.org says only that players are in grades 4-12), and Michigan's Minor Division isn't
+mentioned, so the app names the levels by division and uses Elementary & Middle for younger players too.
+
+The **Junior & Senior** level (Settings) adds the Guide examples marked "Junior/Senior Only" (or whose
+comment limits them to Junior/Senior), and in Section E the forms-of-reasoning arguments: one or two per
+round, as the Guide describes. Visual examples, videos and two-answer examples are Junior/Senior too but
+are not in the app. Explanations for the forms-of-reasoning examples were written from the answer key
+(it names the form for each No Technique answer).
 
 The rules and Guide PDFs were read from an offline copy of agloa.org/prop-docs. Not used, because they
 were not available: the sample round at agloa.org/sample-prop and the online quiz archive.
@@ -29,7 +40,11 @@ Definitive Guide text.
 
 ## Changes made to AGLOA explanations
 
-No answers were changed. Explanations were shortened and simplified for 8-11 year olds throughout.
+No answers were changed. In the first version, the Guide parser marked "Junior/Senior Only" for a whole
+group of examples instead of one example at a time; this is fixed (three Repetition examples are now
+back in Elementary & Middle, and four Junior/Senior examples were taken out of it).
+
+Explanations were shortened and simplified for 8-11 year olds throughout.
 These explanations had mistakes and were rewritten:
 
 - **Section A, Practice Set 1** (Practice Session #2): the Michael Jackson example's explanation talked about Frank Sinatra. Rewritten to match the example.

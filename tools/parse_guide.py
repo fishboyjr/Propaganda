@@ -20,7 +20,7 @@ def classify(sec, head):
         if nm.lower() in main.lower() and (best is None or len(nm) > len(best[1])): best = (n, nm)
     if best: return best[0]
     return None  # other-section or unknown
-HEAD = re.compile(r'^(\s*)(Junior/\s+)?((?:More )?Examples? of .*)$')
+HEAD = re.compile(r'^(\s*)((?:Junior/|Senior|Only)\s+)?((?:More )?Examples? of .*)$')
 STOP = re.compile(r'^\s*(Your Notes|Game Book Definition|From Thinking Straighter|Expanded Definition|Section [A-F] – \d+|\d+\. [A-Z][a-z])')
 out = []
 for sec in 'ACDE':
@@ -35,28 +35,37 @@ for sec in 'ACDE':
         j = i + 1
         if head.endswith('-') or (j < n and lines[j].strip() and not re.match(r'^\s*([a-z]\.|Senior|Only)', lines[j]) and len(lines[j].strip()) < 40 and not lines[j].strip().endswith('.')):
             head = head.rstrip('-') + ('' if head.endswith('-') else ' ') + lines[j].strip(); j += 1
-        body = []
-        hind = len(m.group(1)) + (len(m.group(2) or '') if m.group(2) else 0)
-        hind = len(lines[i]) - len(lines[i].lstrip()) if not m.group(2) else len(re.match(r'^\s*Junior/\s+', lines[i]).group(0))
+        body = []        # (line, marked): marked = a "Junior/ Senior Only" margin note sits on this line
+        pending = False
+        hind = len(lines[i]) - len(lines[i].lstrip()) if not m.group(2) else len(re.match(r'^\s*(?:Junior/|Senior|Only)\s+', lines[i]).group(0))
+        MARK = r'^\s*(Senior|Only|Junior/)'
         while j < n and not HEAD.match(lines[j]) and not STOP.match(lines[j]):
             t = lines[j]
-            if t.strip() and not re.match(r'^\s*(Senior|Only|Junior/)', t) and (len(t) - len(t.lstrip())) < hind and body and any(x.strip() for x in body): break
-            if re.match(r'^\s*(Senior|Only)\s*$', t) or re.match(r'^\s*Junior/\s*$', t): jr = True; j += 1; continue
-            t = re.sub(r'^(Senior|Only|Junior/)\s{2,}', '', t.lstrip()) if re.match(r'^\s*(Senior|Only|Junior/)\s{2,}', t) else t
-            body.append(t); j += 1
-        # stop body at the first unindented prose paragraph after items (guide commentary)
-        text = '\n'.join(body)
+            if t.strip() and not re.match(MARK, t) and (len(t) - len(t.lstrip())) < hind and body and any(x.strip() for x, _ in body): break
+            if re.match(r'^\s*(Senior|Only|Junior/)\s*$', t): pending = True; j += 1; continue
+            marked = pending
+            if re.match(r'^\s*(Senior|Only|Junior/)\s{2,}', t):
+                t = re.sub(r'^(Senior|Only|Junior/)\s{2,}', '', t.lstrip()); marked = True
+            if t.strip(): pending = False
+            body.append((t, marked)); j += 1
         ans = classify(sec, head)
-        items = re.split(r'\n\s*(?=[a-z]\. )', '\n' + text)
-        items = [x for x in items if x.strip()]
-        if len(items) > 1 or re.match(r'\s*[a-z]\. ', items[0] if items else ''):
-            items = [x for x in items if re.match(r'\s*[a-z]\. ', x)]
-        for it in items:
-            it = re.sub(r'^\s*[a-z]\.\s+', '', it.strip())
+        # split into lettered items; an item is Junior/Senior-only if the header or one of its lines is marked
+        items, cur = [], None
+        for t, mk in body:
+            if re.match(r'^\s*[a-z]\. ', t) or cur is None:
+                cur = {'lines': [], 'jr': False, 'lettered': bool(re.match(r'^\s*[a-z]\. ', t))}; items.append(cur)
+            cur['lines'].append(t); cur['jr'] = cur['jr'] or mk
+        if any(x['lettered'] for x in items):
+            items = [x for x in items if x['lettered']]
+        items = [x for x in items if '\n'.join(x['lines']).strip()]
+        for x in items:
+            it = re.sub(r'^\s*[a-z]\.\s+', '', '\n'.join(x['lines']).strip())
             parts = re.split(r'\bComment:\s*', it, maxsplit=1)
             dh = lambda z: re.sub(r'(\w)- (\w)', r'\1\2', re.sub(r'\s+', ' ', z)).strip()
             ex = dh(parts[0]); com = dh(parts[1]) if len(parts) > 1 else ''
-            out.append({'sec': sec, 'head': re.sub(r'\s+', ' ', head), 'ans': ans, 'jr': jr, 'ex': ex, 'com': com})
+            # a comment like "Limit examples like this to Junior/Senior Divisions" also makes it Junior/Senior-only
+            said = bool(re.search(r'(Limit|limited|confined|only)\b[^.]*Junior/ ?Senior', com))
+            out.append({'sec': sec, 'head': re.sub(r'\s+', ' ', head), 'ans': ans, 'jr': jr or x['jr'] or said, 'ex': ex, 'com': com})
         i = j
 json.dump(out, open(sys.argv[2], 'w'), ensure_ascii=False, indent=0)
 from collections import Counter

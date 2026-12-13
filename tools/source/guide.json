@@ -105,6 +105,22 @@
 },
 {
 "sec": "A",
+"head": "Example of Drawing the Line in If-Then form",
+"ans": 3,
+"jr": false,
+"ex": "If you’re against the Contra revolutionaries in Nicaragua, you’re for Communism.",
+"com": "You may condemn both the Communists in power in Nicaragua and the Contra revolutionaries. However, the speaker does not recognize that possibility. If setting a limit is reasonable and even necessary, No Technique is the answer."
+},
+{
+"sec": "A",
+"head": "Example of No Technique rather than Drawing the Line",
+"ans": 0,
+"jr": true,
+"ex": "We cannot cut our price any lower than $3,500 for that copy machine. If we go below that figure, we will not make any money. If they insist on a lower price, we will have to let another company have their business.",
+"com": "The speaker gives a solid reason for drawing the line at $3,500."
+},
+{
+"sec": "A",
 "head": "Example of Drawing the Line rather than No Technique",
 "ans": 3,
 "jr": false,
@@ -409,14 +425,6 @@
 },
 {
 "sec": "A",
-"head": "Example of Causal Oversimplification Rather Than Tabloid Thinking",
-"ans": 9,
-"jr": false,
-"ex": "Put back capital punishment, and you will stop murders.",
-"com": "This speaker sees the absence of capital punishment as the sole reason why people commit murder. Therefore, reinstituting capital punishment will stop (not just cut down) murders."
-},
-{
-"sec": "A",
 "head": "Examples of Inconceivability",
 "ans": 10,
 "jr": false,
@@ -531,7 +539,7 @@
 "sec": "C",
 "head": "Examples of No Technique rather than Appearance",
 "ans": 0,
-"jr": false,
+"jr": true,
 "ex": "Yes, I know that Madelyn is one of the hottest models around. But her hair is always wind-blown, her clothes are too flashy, and she has that come-on smile. We can’t afford to have that look in our new ad campaign. Our customers are too conservative. I say that we select Wanda instead.",
 "com": "The speaker gives valid reasons for reject Madelyn for the company’s ad campaign. Since deciding whether the reasons given for choosing or not choosing the person can be subtle, examples like this should be confined to Junior/Senior Divisions."
 },
@@ -769,6 +777,38 @@
 },
 {
 "sec": "C",
+"head": "Examples of Repetition of words or phrases other than a product or brand name",
+"ans": 6,
+"jr": false,
+"ex": "Have you been waiting for the right opportunity to own a Cadillac? Besides our low, everyday prices we offer: FREE LOAN CAR – while yours is in the shop FREE VALET PARKING – to save valuable time FREE COURTESY CAR – to home or work Come to Spencer Cadillac, at Fifth and Madison.",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of Repetition of words or phrases other than a product or brand name",
+"ans": 6,
+"jr": false,
+"ex": "TV ad: “Don’t talk to me about paint unless you talk about the best. Don’t talk to me about quality unless you talk about the best. Don’t talk to me about cost unless you talk about the best. That’s why I buy only the best, Benjamin Smith paint.”",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of Repetition of words or phrases other than a product or brand name",
+"ans": 6,
+"jr": false,
+"ex": "Coach to her team before the big game: “Ladies, remember: Poise, Pride, and Performance. Go get ‘em!”",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of Repetition of words or phrases other than a product or brand name",
+"ans": 6,
+"jr": true,
+"ex": "Magazine ad for Geico insurance in March, the month of the NCAA Basketball Tournament: “Switch. Swish. Save. While the adrenaline is up, and you’re putting together your bracket, find out how much you could save on car insurance with GEICO. Get a fast, free quote today.”",
+"com": ""
+},
+{
+"sec": "C",
 "head": "Examples of Repetition not involving ads",
 "ans": 6,
 "jr": false,
@@ -782,14 +822,6 @@
 "jr": false,
 "ex": "Stephen arguing on the phone with Jessica: “Why don’t you ask Rhett? After all, isn’t Rhett your favorite? And didn’t you want Rhett to go instead of me? And hasn’t Rhett been the boy of your dreams all along. Well, I just hope you and Rhett are happy because you deserve each other.”",
 "com": "You’ve made your point, Stephen. You really don’t like Rhett!"
-},
-{
-"sec": "C",
-"head": "Examples of Repetition not involving ads",
-"ans": 6,
-"jr": false,
-"ex": "Magazine ad for Geico insurance in March, the month of the NCAA Basketball Tournament: “Switch. Swish. Save. While the adrenaline is up, and you’re putting together your bracket, find out how much you could save on car insurance with GEICO. Get a fast, free quote today.”",
-"com": ""
 },
 {
 "sec": "C",
@@ -811,7 +843,7 @@
 "sec": "C",
 "head": "Example of No Technique Rather Than Repetition",
 "ans": 0,
-"jr": false,
+"jr": true,
 "ex": "Teacher to the class in the last minute of class: “Johnny, what did I tell you would happen tomorrow?” Johnny: “We’re having a test on chapter ten.” Teacher: “Right, a test on chapter ten. What will you prepare for tonight, Sally?” Sally: “A test on chapter ten.”",
 "com": ""
 },
@@ -977,6 +1009,14 @@
 },
 {
 "sec": "C",
+"head": "Examples of No Technique rather than Sophistical Formula",
+"ans": 0,
+"jr": true,
+"ex": "There is an old saying: “Don’t put all your eggs in one basket.” In the investment business, those are wise words. I know that buying Argentinean stocks seems attractive right now because there is a good chance they will go up. But they are volatile and could go down too. I recommend that you keep 50% of your money in U.S. Treasury bonds.",
+"com": "The speaker gives good reasons for diversity in stock purchases. The proverb is supported by logic."
+},
+{
+"sec": "C",
 "head": "Example of Slogans rather than Sophistical Formula",
 "ans": 7,
 "jr": false,
@@ -1069,6 +1109,14 @@
 "ans": 2,
 "jr": false,
 "ex": "Student to teacher: “Mr. Cheney, I’ve been thinking it over. I think your rule against chewing gum is a good rule after all. By the way, may I change seats with John?”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Example of No Technique rather than Appeal to Flattery",
+"ans": 0,
+"jr": true,
+"ex": "Principal addressing the Honor Society members: “You are the academic leaders of our school. Our tradition here at East Clintwood High is to ask more of our leaders. That is why every year the Honor Society tutors students having trouble in their classes and why the Honor Society members organize a Quiz Bowl competition for schools in this area.”",
 "com": ""
 },
 {
@@ -1595,7 +1643,7 @@
 "sec": "E",
 "head": "Example of Concurrency rather than Post Hoc",
 "ans": 1,
-"jr": false,
+"jr": true,
 "ex": "Statement by a candidate at a political debate: “Since my opponent became mayor, our city has lost over 20,000 jobs.”",
 "com": "The word “since” is ambiguous. In this case, it has the sense of “while.” What the statement means is, “During the time my opponent has been mayor, our city has lost over 20,000 jobs.” So Concurrency is the Technique since many national and even international factors affect a city’s economy. Limit examples like this to Junior/Senior Divisions."
 },
@@ -1806,6 +1854,14 @@
 "jr": false,
 "ex": "Ad: “Beer is like sunshine. Without sunshine your day is spoiled. Without beer, especially Steuben’s, your day is a loss.”",
 "com": "Even beer drinkers would question whether “beer is like sunshine.” Even accepting the simile, the conclusion that a day is ruined without beer does not follow."
+},
+{
+"sec": "E",
+"head": "Example of Faulty Analogy with a true conclusion",
+"ans": 5,
+"jr": true,
+"ex": "Squares are quadrilaterals. Rectangles are quadrilaterals. Therefore, squares are rectangles.",
+"com": "The conclusion is valid but does not follow from the premises. If you accept this argument as legal, you also must accept the alternate conclusion, “Therefore, rectangles are squares,” which is not true."
 },
 {
 "sec": "E",
