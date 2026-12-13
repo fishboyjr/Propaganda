@@ -565,8 +565,8 @@
       '<details style="margin-top:6px"><summary>Want a less robotic voice?</summary><div class="small">' +
         "<p>The voice comes from your device, and most devices can download much better ones for free. After downloading, close and reopen this app, then pick the new voice above.</p>" +
         '<ul class="facts">' +
-          "<li><b>iPhone or iPad:</b> Settings &rarr; Accessibility &rarr; Spoken Content &rarr; Voices &rarr; English. Download a voice marked <i>Enhanced</i> or <i>Premium</i> (for example Ava, Zoe or Evan).</li>" +
-          "<li><b>Mac:</b> System Settings &rarr; Accessibility &rarr; Spoken Content &rarr; System voice &rarr; Manage Voices. Download an <i>Enhanced</i> or <i>Premium</i> English voice. Safari uses it.</li>" +
+          "<li><b>iPhone or iPad:</b> Settings &rarr; Accessibility &rarr; Read &amp; Speak &rarr; Voices &rarr; English. Tap a voice, such as Ava, Zoe or Evan, then tap the download (cloud) button next to its <i>Enhanced</i> or <i>Premium</i> version. These are big downloads (100&nbsp;MB or more), so use Wi-Fi. On iOS/iPadOS 18 or earlier, <i>Read &amp; Speak</i> is called <i>Spoken Content</i>.</li>" +
+          "<li><b>Mac:</b> System Settings &rarr; Accessibility &rarr; Read &amp; Speak. Click the &#9432; button next to <i>System voice</i>, choose English, and click an <i>Enhanced</i> or <i>Premium</i> voice to download it. Safari uses it. (On macOS 15 or earlier, this is under <i>Spoken Content</i>.)</li>" +
           "<li><b>Android:</b> Settings &rarr; search for <i>Text-to-speech</i>. Choose <i>Speech Services by Google</i>, then install English voice data and pick a voice.</li>" +
           "<li><b>Windows:</b> open this app in <b>Microsoft Edge</b>. It has natural voices, like <i>Microsoft Ava Online (Natural)</i>, while you're online.</li>" +
           "<li><b>Chrome on a computer or Chromebook:</b> try the <i>Google US English</i> or <i>Google UK English</i> voices (they need internet).</li>" +
