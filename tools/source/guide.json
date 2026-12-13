@@ -1,0 +1,1978 @@
+[
+{
+"sec": "A",
+"head": "Example of Prejudice Against Someone",
+"ans": 1,
+"jr": false,
+"ex": "Don’t invite David for Thanksgiving dinner. His last name is Rosenberg, which means he’s Jewish.",
+"com": "Since no valid reason is given for excluding David, the assumption is that the speaker is prejudiced against Jews."
+},
+{
+"sec": "A",
+"head": "Example of Prejudice For Someone",
+"ans": 1,
+"jr": false,
+"ex": "Let’s invite David to join our club. We need a Jewish member.",
+"com": "No valid reason is given for inviting David. If the speaker said, “We need a Jewish member to add a different perspective to our Comparative Religions club,” the answer would be No Technique."
+},
+{
+"sec": "A",
+"head": "Example of No Technique rather than Prejudice",
+"ans": 0,
+"jr": false,
+"ex": "Business owner: “I refuse to discuss the issue of equal pay for equal work with Mary. She is not the workers’ representative and has no authority to negotiate with us.”",
+"com": "The owner’s objection to Mary is valid. If he refused to talk with her because she is a woman, the answer would be Prejudice."
+},
+{
+"sec": "A",
+"head": "Example of Prejudice rather than No Technique",
+"ans": 1,
+"jr": false,
+"ex": "Dear Miss Jones: We regret to inform you that the Board has rejected your application for membership in the Pinewood Club. The Pinewood Club is for men only.",
+"com": "The Club may have what it considers to be solid reasons for its men only policy. However, none is stated."
+},
+{
+"sec": "A",
+"head": "Examples of Academic Detachment",
+"ans": 2,
+"jr": false,
+"ex": "The tweed wool coat has nice lines, fits well, and is very warm. This tan cashmere is also warm and comfortable. Which one should I buy? I don’t know. I’ll just wait until next year to buy a coat.",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of Academic Detachment",
+"ans": 2,
+"jr": false,
+"ex": "All three candidates have been throwing dirt at each other during the campaign, so I’m not going to vote for any of them. I’m staying home on Election Day.",
+"com": "This example shows that there may be more than two choices that the speaker refuses to pick."
+},
+{
+"sec": "A",
+"head": "Examples of Academic Detachment",
+"ans": 2,
+"jr": false,
+"ex": "John told me this was an excellent book, while Judy told me it took her hours to read, and the ending wasn’t worth it. I don’t know which one to believe.",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of Academic Detachment Transferring a Decision to Another",
+"ans": 2,
+"jr": false,
+"ex": "Principal to Personnel Officer: “I could put Mr. Perkins in that position because he is an excellent disciplinarian. Maybe Mrs. Randolph should get the job because she’s so strong in math and science. Decisions! Why don’t you just send me a new teacher after Christmas?”",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of Academic Detachment Transferring a Decision to Another",
+"ans": 2,
+"jr": false,
+"ex": "At City Council meetings, whenever faced with opposition to a proposal, Councilman McGuire would always say, “I don’t think we should take it upon ourselves to settle this issue; instead, let’s put it to a vote of the people.”",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Example of recommending Academic Detachment",
+"ans": 2,
+"jr": false,
+"ex": "The United States has consistently backed Israel in the Middle East. But both Sharon of Israel and Arafat of the Palestinians are immoral leaders who simply want to wipe out the other side. We should be neutral in the conflict.",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Example of No Technique rather than Academic Detachment",
+"ans": 0,
+"jr": false,
+"ex": "I didn’t vote in the student council election because I was new in the school and didn’t know the qualifications of the candidates.",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of Drawing the Line",
+"ans": 3,
+"jr": false,
+"ex": "Father tells his family: “Well, take your pick. Tonight you can watch either the NBC miniseries or the ABC Game of the Week.”",
+"com": "Even without cable TV, there are other choices besides these two."
+},
+{
+"sec": "A",
+"head": "Examples of Drawing the Line",
+"ans": 3,
+"jr": false,
+"ex": "U.S. Senator: “We must attack Iran, or that country will soon control the entire Middle East.”",
+"com": "The speaker ignores other options such as diplomacy and forming a coalition of nations to stop Iran’s aggression. And if the attack is not made, why is it inevitable that Iran will control the entire Middle East?"
+},
+{
+"sec": "A",
+"head": "Example of Drawing the Line rather than No Technique",
+"ans": 3,
+"jr": false,
+"ex": "I’m not opposed to hunting in general, but I draw the line at mammals. Mammals",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of Not Drawing the Line",
+"ans": 4,
+"jr": false,
+"ex": "I’ve been absent from school for ten days already. What’s another day?",
+"com": "Another day means still more work to make up when you return."
+},
+{
+"sec": "A",
+"head": "Examples of Not Drawing the Line",
+"ans": 4,
+"jr": false,
+"ex": "Customer service representative to a potential customer on the phone: “Regular phone service is $10.90 per month. For just $1.25 more per month, why not add Call Forwarding?”",
+"com": "If I don’t need Call Forwarding, I’ll waste the $1.25 every month."
+},
+{
+"sec": "A",
+"head": "Examples of Not Drawing the Line",
+"ans": 4,
+"jr": false,
+"ex": "We have already sent 50,000 troops to Afghanistan. We have committed ourselves. If things worsen, we will have to send more.",
+"com": "If the invasion is not working, what will sending more troops do other than waste more lives."
+},
+{
+"sec": "A",
+"head": "Examples of No Technique rather than Not Drawing the Line",
+"ans": 0,
+"jr": false,
+"ex": "Mother to son: “You have already missed ten days of school. Today is Friday. Stay home one more day and, after the weekend, return to school at full strength.”",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of No Technique rather than Not Drawing the Line",
+"ans": 0,
+"jr": false,
+"ex": "Yes, our original deadline for deciding on the new computer vendor was today. But we have not yet heard from two of the major companies that we deal with. If we don’t wait for their prices, we may not get the best deal for our school. I think we should wait for a couple of more days to receive all the information that will help us make the best decision.",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of Conservatism",
+"ans": 5,
+"jr": false,
+"ex": "We have used these scoresheets for every academic games tournament for the last 18 years. There is no reason to change to the new ones.",
+"com": "You must give a reason why the new ones are not an improvement, not just cite the fact that the old ones have been used for 18 years."
+},
+{
+"sec": "A",
+"head": "Examples of Conservatism",
+"ans": 5,
+"jr": false,
+"ex": "Nothing binds us one to the other like a promise kept. For more than 140 years, Mass Mutual has been helping people keep their promises by ensuring we have the financial strength to keep ours. That’s why families and businesses rely on us to insure their lives, their health, and their financial future.",
+"com": "Sure, Mass Mutual has insured families for many years, but that doesn’t mean they offer a policy that’s best for you."
+},
+{
+"sec": "A",
+"head": "Example of Radicalism",
+"ans": 5,
+"jr": false,
+"ex": "“We Democrats must take a fundamentally different approach from the Republican agenda of the past eight years,” said the Party Chairman at a news conference.",
+"com": "Is there nothing good in the Republican agenda? Why not keep policies that have worked and focus on replacing the ones that don’t?"
+},
+{
+"sec": "A",
+"head": "Example of Moderatism",
+"ans": 5,
+"jr": false,
+"ex": "Ad: “Sealy Serta mattresses represent the perfect combination of mattress qualities. They’re not too hard. They’re not too soft. They conform to fit your body. Try one today.”",
+"com": "You may need a hard mattress or a soft mattress to conform to your body."
+},
+{
+"sec": "A",
+"head": "Examples of No Technique rather than Conservatism, Radicalism, Moderatism",
+"ans": 0,
+"jr": false,
+"ex": "After a yearlong study of the problem, the school administration has decided that the proposed new method of computing class rank is no better than the method already used. So no change will be made in the current procedure.",
+"com": "The study revealed that it’s not worth the trouble to train everyone in the new ranking system. This is sound policy."
+},
+{
+"sec": "A",
+"head": "Examples of No Technique rather than Conservatism, Radicalism, Moderatism",
+"ans": 0,
+"jr": false,
+"ex": "The current administration has failed on every front. The economy is in shambles. Our national security is much worse. The budget deficit is a record high. A change is clearly needed in Washington.",
+"com": "If the speaker went on to recommend a specific candidate without giving reasons why that candidate would have a good chance to solve the problems that were enumerated, the answer would be Radicalism."
+},
+{
+"sec": "A",
+"head": "Examples of Rationalization",
+"ans": 6,
+"jr": false,
+"ex": "There was no way for me to win the Equations match last week. The girl I played knew both judges in the room. I didn’t know either one.",
+"com": "Was a judge even called to the table? How did knowing the judges help her to win?"
+},
+{
+"sec": "A",
+"head": "Examples of Rationalization",
+"ans": 6,
+"jr": false,
+"ex": "A student, after receiving poor marks in French for four straight marking periods, says, “French is not a very important language. Besides the classroom organization is poor.”",
+"com": "When in doubt, blame the teacher."
+},
+{
+"sec": "A",
+"head": "Example of No Technique Rather Than Rationalization",
+"ans": 0,
+"jr": false,
+"ex": "I was sick the night before and didn’t get a chance to study. I should have asked the professor if I could take the test another time. I made a big mistake by taking it and paid the price with an F.",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of Wishful Thinking",
+"ans": 7,
+"jr": false,
+"ex": "I deserve a good grade because I put a lot of effort into this course.",
+"com": "You deserve a good grade if you make high marks on the assignments and tests. Effort is necessary, but results matter."
+},
+{
+"sec": "A",
+"head": "Examples of Wishful Thinking",
+"ans": 7,
+"jr": false,
+"ex": "Husband greeting visitors on Thanksgiving: “Mom has worked hard preparing a big meal. Everyone’s gonna love it!”",
+"com": "Working hard on the meal doesn’t guarantee it’ll be delicious."
+},
+{
+"sec": "A",
+"head": "Examples of No Technique rather than Wishful Thinking",
+"ans": 0,
+"jr": false,
+"ex": "Polls show our candidate with a big lead. If we keep this momentum going and avoid stupid mistakes, we should win the election.",
+"com": "With a “big” lead, the strategy is sound. Even if the opponent gains some ground, you should still win."
+},
+{
+"sec": "A",
+"head": "Examples of No Technique rather than Wishful Thinking",
+"ans": 0,
+"jr": false,
+"ex": "I’ve studied my worksheets, attended every practice session, and finished in the top 10% of all four games. I should do well at the national tournament.",
+"com": "The speaker does not guarantee a championship or a victory in every round. But doing well is a reasonable expectation."
+},
+{
+"sec": "A",
+"head": "Example of Rationalization rather than Wishful Thinking",
+"ans": 6,
+"jr": false,
+"ex": "I did lousy on the math test, but I just didn’t have enough time to study for it.",
+"com": "Didn’t have enough time or didn’t take enough time to study?"
+},
+{
+"sec": "A",
+"head": "Example of Wishful Thinking rather than Rationalization",
+"ans": 7,
+"jr": false,
+"ex": "I haven’t had much time to study for the math test. But I know Mrs. Chalmers will give me every break when she grades it. I’ve answered more of her questions in class than anyone.",
+"com": "Mrs. Chalmers will put more weight in how you answer the questions on the test rather than how many you answered in class."
+},
+{
+"sec": "A",
+"head": "Example of Tabloid Thinking",
+"ans": 8,
+"jr": false,
+"ex": "Dave is a typical programmer – you know, thick glasses, pale, skinny, and hardly able to talk to a normal human being.",
+"com": "The speaker stereotypes Dave but doesn’t call for any action in his favor or against him."
+},
+{
+"sec": "A",
+"head": "Example of Tabloid Thinking containing a complimentary remark",
+"ans": 8,
+"jr": false,
+"ex": "I’m looking forward to the party. Domingo will be there. You know those Brazilians – creative, energetic, and great dancers.",
+"com": "The speaker does not say “Let’s not go because Domingo will be there” or “let’s not talk to Domingo.” Therefore, this example is not Prejudice. However, the speaker does stereotype Brazilians by assuming Domingo will be a great dancer."
+},
+{
+"sec": "A",
+"head": "Example of Prejudice rather than Tabloid Thinking",
+"ans": 1,
+"jr": false,
+"ex": "We should have our end-of-year party at Luigi’s house. His mother is Italian; so she must be a good cook.",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Example of Tabloid Thinking rather than Prejudice",
+"ans": 8,
+"jr": false,
+"ex": "I envy Vince. His mother is Italian; so she must be a good cook.",
+"com": "No action for or against Vince or his mother is proposed."
+},
+{
+"sec": "A",
+"head": "Example of Drawing the Line rather than Tabloid Thinking",
+"ans": 3,
+"jr": false,
+"ex": "High school teacher: “Another one of our students died in a car wreck. He must have been high on either drugs or alcohol.”",
+"com": "The speaker gives only two possible explanations for the student’s death when it is possible that neither drugs nor alcohol was involved."
+},
+{
+"sec": "A",
+"head": "Example of Tabloid Thinking Rather Than Drawing the Line",
+"ans": 3,
+"jr": false,
+"ex": "All teenagers either drink or use drugs.",
+"com": "While there is an implicit condemnation of teenagers, the speaker does not give an actual teenager a choice or accuse a specific teenager of doing one or the other destructive action. Instead, the speaker states a generalization about teenagers."
+},
+{
+"sec": "A",
+"head": "Examples of Causal Oversimplification",
+"ans": 9,
+"jr": false,
+"ex": "The recent war was a result of miscommunication between the leaders of Botswana and South Africa. If they would have just spoken directly with one another, the war would have been avoided.",
+"com": "Oh that peace were that simple to achieve!"
+},
+{
+"sec": "A",
+"head": "Examples of Causal Oversimplification",
+"ans": 9,
+"jr": false,
+"ex": "It’s easy to stop inflation. Get the Federal government to balance its budget.",
+"com": "Inflation involves many more factors besides whether the Federal budget is balanced."
+},
+{
+"sec": "A",
+"head": "Examples of Causal Oversimplification",
+"ans": 9,
+"jr": false,
+"ex": "Why did we lose the game? Simple. Sean Smith struck out twice with the bases loaded.",
+"com": "We tend to remember the good/bad plays from late in the game and forget the earlier ones that affected the score."
+},
+{
+"sec": "A",
+"head": "Examples of No Technique rather than Causal Oversimplification",
+"ans": 0,
+"jr": false,
+"ex": "My toy broke because Brittany threw it on the floor. If she had not done that, my favorite toy would still be here with me today.",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of No Technique rather than Causal Oversimplification",
+"ans": 0,
+"jr": false,
+"ex": "Poor home life is one reason many of our kids cannot read. If we are going to make any progress with these kids, we have to get them some help outside of school as well as while they are here.",
+"com": "Notice the words “one reason many of our kids ….” Also, the speaker does not guarantee success but offers a way to “make … progress.”"
+},
+{
+"sec": "A",
+"head": "Examples of Drawing the Line rather than Causal Oversimplification",
+"ans": 3,
+"jr": false,
+"ex": "The only alternative to the present corrupt tax system is a flat tax rate.",
+"com": "The speaker offers two choices: stay with the current system or adopt a flat tax rate. A slight change in wording can make this Causal Oversimplification: “The only solution to our corrupt tax system is a flat tax rate.”"
+},
+{
+"sec": "A",
+"head": "Examples of Drawing the Line rather than Causal Oversimplification",
+"ans": 3,
+"jr": false,
+"ex": "Here is my view on a Middle East problem: What is Arab should be Palestinian, and what is Jewish should be Israeli.",
+"com": "The speaker draws a line in the sand: Jews on one side, Arabs on the other."
+},
+{
+"sec": "A",
+"head": "Example of Causal Oversimplification rather than Drawing the Line",
+"ans": 9,
+"jr": false,
+"ex": "Put back capital punishment, and you will stop murders.",
+"com": "The speaker implicitly offers two alternatives: do what I say and stop murders or ignore my suggestion and keep the status quo. However, in the speaker’s mind, the reason why this suggestion offers an effective solution is that the absence of capital punishment is the sole cause of murders. Also If the speaker merely concluded that “you will reduce the murder rate” rather than “you will stop murders,” the statement might be No Technique."
+},
+{
+"sec": "A",
+"head": "Example of Rationalization rather than Causal Oversimplification",
+"ans": 6,
+"jr": false,
+"ex": "My accident was caused by the potholes in the street.",
+"com": "The speaker refers to his or her specific accident and does not generalize to “All accidents are caused by the potholes in the streets.”"
+},
+{
+"sec": "A",
+"head": "Example of Causal Oversimplification rather than Rationalization",
+"ans": 9,
+"jr": false,
+"ex": "If the city would just fix the potholes in the streets, we’d have fewer accidents.",
+"com": "This speaker gives one remedy (fix the potholes) for a general and widespread problem (traffic accidents)."
+},
+{
+"sec": "A",
+"head": "Example of Tabloid Thinking Rather Than Causal Oversimplification",
+"ans": 9,
+"jr": false,
+"ex": "Murderers don’t care about human life, not even their own. So capital punishment is not a deterrent for them.",
+"com": "The speaker makes a generalization about murderers."
+},
+{
+"sec": "A",
+"head": "Example of Causal Oversimplification Rather Than Tabloid Thinking",
+"ans": 9,
+"jr": false,
+"ex": "Put back capital punishment, and you will stop murders.",
+"com": "This speaker sees the absence of capital punishment as the sole reason why people commit murder. Therefore, reinstituting capital punishment will stop (not just cut down) murders."
+},
+{
+"sec": "A",
+"head": "Examples of Inconceivability",
+"ans": 10,
+"jr": false,
+"ex": "You say that the police have arrested Mayor Simpson for fraud? He has been the only honest politician in our whole city for ten years. There’s no way that he could have stolen money!",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Examples of Inconceivability",
+"ans": 10,
+"jr": false,
+"ex": "I just can’t understand why students would go on strike. If I were a student, I wouldn’t strike.",
+"com": ""
+},
+{
+"sec": "A",
+"head": "Example of Prejudice rather than Inconceivability",
+"ans": 1,
+"jr": false,
+"ex": "Donald Trump could say that 2 plus 2 is 4, and I still wouldn’t agree with him.",
+"com": "The speaker has already prejudged everything Trump says."
+},
+{
+"sec": "A",
+"head": "Example of Inconceivability rather than Prejudice",
+"ans": 10,
+"jr": false,
+"ex": "You say Donald Trump praised Hillary Clinton. Sorry, but there’s no way that could happen. It must have been done tongue-in-cheek.",
+"com": "The key words are “there’s no way.” The speaker cannot believe that Trump praised a Democrat since he believes Trump is prejudiced against Clinton."
+},
+{
+"sec": "A",
+"head": "Example of No Technique rather than Inconceivability",
+"ans": 0,
+"jr": false,
+"ex": "Four of Central’s starters have earned scholarships to play college basketball. None of our starters got a look from any college. It’s obvious why they have won 25 games in a row. We have very little chance to beat them.",
+"com": "The speaker gives solid reasons why his team won’t win. Also he says “very little chance” rather than “no chance.”"
+},
+{
+"sec": "A",
+"head": "Example of Wishful Thinking Rather Than Inconceivability",
+"ans": 7,
+"jr": false,
+"ex": "Jack: “I won’t ever get cancer because I don’t smoke.”",
+"com": "Not smoking may keep Jack from getting lung cancer. However, there are many other kinds of cancer unrelated to smoking."
+},
+{
+"sec": "A",
+"head": "Example of Inconceivability Rather Than Wishful Thinking",
+"ans": 7,
+"jr": false,
+"ex": "Jack really doesn’t have to concern himself with cancer. After all, he’s never smoked a day in his life.",
+"com": "This speaker cannot conceive of a non-smoker getting cancer."
+},
+{
+"sec": "A",
+"head": "Example of Causal Oversimplification Rather Than Inconceivability",
+"ans": 9,
+"jr": false,
+"ex": "Assistant principal to principal: “Mrs. Smith’s third grade class did not get good grades this semester. Let's get them a different teacher. Obviously it's her fault they scored so low.”",
+"com": "While the assistant principal might be thinking that the third grade class will never do well with Mrs. Smith as their teacher, what the assistant explicitly states is that she is the cause of their low scores."
+},
+{
+"sec": "A",
+"head": "Example of Inconceivability Rather Than Causal Oversimplification",
+"ans": 9,
+"jr": false,
+"ex": "Mathematics and me just don’t get along. No matter how much I study, I will never get better than a C in any math class. I am hopeless.",
+"com": "The speaker implies that his lack of ability in math is the sole cause of his never getting an A or B in the subject. But the thrust of the statement is that he cannot imagine himself doing well in math."
+},
+{
+"sec": "C",
+"head": "Example of a positive conclusion from Appearance",
+"ans": 1,
+"jr": false,
+"ex": "That girl exchange student from Denmark is really a sharp dresser. I’ll bet she’s smart, too.",
+"com": "Don’t you wish that all you had to do to be intelligent is to dress smart?"
+},
+{
+"sec": "C",
+"head": "Example of a negative conclusion from Appearance",
+"ans": 1,
+"jr": false,
+"ex": "How can you hire Clyde as a night watchman for our office building? Clyde looks as though he doesn’t own a comb and changes clothes once a week at most.",
+"com": "What difference does it make how a night watchman dresses or combs his hair? Presumably no one is around to see him anyway."
+},
+{
+"sec": "C",
+"head": "Examples of Appearance in ads",
+"ans": 1,
+"jr": false,
+"ex": "A television ad for an accounting service showed a man in a gray business suit with a subdued, respectful tie. His hair was nicely styled.",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of Appearance in ads",
+"ans": 1,
+"jr": false,
+"ex": "Car dealer’s ad: “Our new Buick Regal is really sharp! It has some sleek but elegant lines. You’ll particularly like the slant of the back window and the cut of the front fenders. Also, the color is our newest metallic combination. You can’t miss with this model.”",
+"com": "OK, it looks great, but how does it drive? What about cost? Gas mileage?"
+},
+{
+"sec": "C",
+"head": "Examples of No Technique rather than Appearance",
+"ans": 0,
+"jr": false,
+"ex": "Whenever you go for a job interview, you should dress nicely and be courteous and respectful. That is good advice; you should act on it.",
+"com": "You want to make a good first impression. So this is sound thinking and neither Appearance nor Manner."
+},
+{
+"sec": "C",
+"head": "Examples of No Technique rather than Appearance",
+"ans": 0,
+"jr": false,
+"ex": "Yes, I know that Madelyn is one of the hottest models around. But her hair is always wind-blown, her clothes are too flashy, and she has that come-on smile. We can’t afford to have that look in our new ad campaign. Our customers are too conservative. I say that we select Wanda instead.",
+"com": "The speaker gives valid reasons for reject Madelyn for the company’s ad campaign. Since deciding whether the reasons given for choosing or not choosing the person can be subtle, examples like this should be confined to Junior/Senior Divisions."
+},
+{
+"sec": "C",
+"head": "Example of a positive conclusion from Manner",
+"ans": 2,
+"jr": false,
+"ex": "Melissa was bubbly and cool. She really handled those tough questions with confidence. She is a much better candidate for the job of warehouse stock clerk than Sally, who was nervous and jittery.",
+"com": "To conclude that Melissa is “bubbly and cool” and Sally is “nervous and jittery” requires observing their behavior for at least a short time. As a behind the scenes job, warehouse stock clerk doesn’t require interacting with the customers. So the behavior of the two girls is irrelevant. If they were applying for a sales or public relations position, their manner would be important, and No Technique would be the answer."
+},
+{
+"sec": "C",
+"head": "Example of a negative conclusion from Manner",
+"ans": 2,
+"jr": false,
+"ex": "When will you come to realize that André cannot be hired as our new data entry clerk? He has a terrible lisp, and it is difficult to understand him when he speaks.",
+"com": "Why does a lisp prevent André from being excellent at data entry? He “speaks” through his keyboard."
+},
+{
+"sec": "C",
+"head": "Example of Manner determining choice of a political candidate",
+"ans": 2,
+"jr": false,
+"ex": "My friend was backstage before the presidential debate. He said Clinton was calm, cool, and collected, but Dole was a nervous wreck. Clinton is obviously the better candidate.",
+"com": "How did the candidates do during the debate? And does debate performance, positive or negative, carry over to effectiveness in office?"
+},
+{
+"sec": "C",
+"head": "Example of No Technique rather than Manner",
+"ans": 0,
+"jr": false,
+"ex": "President of a company: “I chose Donna as our Public Relations Director. I was impressed with her poise and easy manner when interacting with the press.”",
+"com": "The attributes cited are important for a Public Relations Director."
+},
+{
+"sec": "C",
+"head": "Example of Appearance rather than Manner",
+"ans": 1,
+"jr": false,
+"ex": "I watch the news on Channel 7. I can’t stand the beady eyes of that newscaster on Channel 9.",
+"com": "No mention is made of the content of the news presented on either channel. The reason for preferring one station to the other is the way the newscaster’s eyes look."
+},
+{
+"sec": "C",
+"head": "Example of Manner rather than Appearance",
+"ans": 2,
+"jr": false,
+"ex": "I never watch the news on Channel 9. I can’t stand the way the lead newscaster reads the news and speaks to her co-host.",
+"com": "The behavior of the lead newscaster is made the basis of the preference. The content of the broadcast is not mentioned."
+},
+{
+"sec": "C",
+"head": "Examples of Degrees and Titles",
+"ans": 3,
+"jr": false,
+"ex": "Ad in a football game souvenir program: “Robertson Bus Line. PROUD TO BE THE OFFICIAL CHARTER BUS PROVIDER OF THE TEXAS LONGHORNS.”",
+"com": "Presumably Robertson Bus Line was chosen by the university over all other companies bidding to provide transportation for the Longhorns. So “Official Charter Bus Provider” is a title of attainment."
+},
+{
+"sec": "C",
+"head": "Examples of Degrees and Titles",
+"ans": 3,
+"jr": false,
+"ex": "X“I like the perfect fit, luxurious feel, and inner warmth of my Brady’s Leather Jacket,” says Laura Stern, President of the American Dog-Breeders Association.",
+"com": "She knows a great deal about dogs. But why does that make her an expert on jackets?"
+},
+{
+"sec": "C",
+"head": "Examples of Degrees and Titles",
+"ans": 3,
+"jr": false,
+"ex": "Dr. Maria Morgan is the chairperson of the prestigious Senate Foreign Relations Committee. Her views tonight on the necessity of man’s flight to Mars will be intriguing. You do not want to miss it, at only $30 admission.",
+"com": "The topic of her talk is close to her field in the Senate because it involves a government program. However, it does not pertain to foreign relations. Therefore, her position on the Foreign Relations Committee does not make her an expert on space flight. Nor does calling her “Doctor” shed any light on why anyone should spend $30 to hear her speech."
+},
+{
+"sec": "C",
+"head": "Examples of Degrees and Titles",
+"ans": 3,
+"jr": false,
+"ex": "My economics professor said, “Bank of America stocks are going to be a good investment and I’m going to buy some.” That was good enough for me. I bought some, too.",
+"com": "This one is a close call. However, it cannot be presumed that someone with expertise in economic theory knows how to invest in the stock market. If an experienced investment counselor made the recommendation, the answer would be No Technique."
+},
+{
+"sec": "C",
+"head": "Example of No Technique rather than Degrees and Titles",
+"ans": 0,
+"jr": false,
+"ex": "I would like to introduce our Environmental Pollution speaker, Mr. Roger Rogue. He is a member of the President’s Committee on Pollution Control and is former Director of the State Wildlife Association.",
+"com": "A member of the Committee on Pollution Control can be presumed to be qualified to speak about Environmental Pollution."
+},
+{
+"sec": "C",
+"head": "Example of No Technique rather than Degrees and Titles",
+"ans": 0,
+"jr": false,
+"ex": "After the Surgeon General of the United States said that smoking is harmful to your health, I quit smoking right away.",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Example of Degrees and Titles rather than No Technique",
+"ans": 3,
+"jr": false,
+"ex": "News release from Nutrisystem: “Dr. Richard Heck, 2010 Chemistry Nobel Prize Winner, is representing Nutrisystem in their next advertising campaign.”",
+"com": "Nutrisystem involves vitamins and nutrition which fall under the general heading of chemistry. But, with no explanation of what Dr. Heck’s Nobel Prize research involved, his expertise is questionable. In other words, the benefit of the doubt concerning the applicability of the degree or title lands on the side of skepticism. Also, someone might argue that the news release just reports a fact and therefore is not propaganda. But the news release comes from the company and is intended to promote the product."
+},
+{
+"sec": "C",
+"head": "Examples of Numbers",
+"ans": 4,
+"jr": false,
+"ex": "We must withdraw from Afghanistan. Last week alone, 3,617 casualties among U.S. forces were reported.",
+"com": "The number of casualties is alarming. However, many other factors must be considered when deciding on a major policy change."
+},
+{
+"sec": "C",
+"head": "Examples of Numbers",
+"ans": 4,
+"jr": false,
+"ex": "Ad: “Use Galma-Mudd, the face cream preferred by eight out of ten women in the Cleveland area.”",
+"com": "Just because 80% of women in the area buy the product, that doesn’t make it best for you."
+},
+{
+"sec": "C",
+"head": "Example of Numbers in politics",
+"ans": 4,
+"jr": false,
+"ex": "From a speech by a candidate running against the current governor: “My opponent has raised taxes $750 million. In our already crippled oil and gas industry, he added a 10% leasing fee and raised taxes on natural gas 43%.”",
+"com": "The numbers quoted seem to paint a bad picture of the incumbent. However, are they accurate? Did a financial crisis in the state make higher taxes necessary?"
+},
+{
+"sec": "C",
+"head": "Example of Numbers with a negative conclusion",
+"ans": 4,
+"jr": false,
+"ex": "Only 3% of TV viewers watch that program each week. How can you possibly like it?",
+"com": "A large percentage (97%) does not watch the program. However, the show may provide quality entertainment for the small minority who enjoy it."
+},
+{
+"sec": "C",
+"head": "Examples of No Technique rather than Numbers",
+"ans": 0,
+"jr": false,
+"ex": "Well, 68% of the townspeople approved it. That means the new bridge will be built.",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of Status involving well-known persons",
+"ans": 5,
+"jr": false,
+"ex": "Ad for milk by the National Dairy Association: “LeBron James drinks milk. So should you.”",
+"com": "Even if LeBron were identified as “basketball great” or some other designation that represents the sponsor’s opinion (as opposed to a title of attainment like “three-time Most Valuable Player”), the answer would still be Status, not Degrees and Titles, because he possesses “some degree of fame or prestige.”"
+},
+{
+"sec": "C",
+"head": "Example of Status involving an institution or organization",
+"ans": 5,
+"jr": false,
+"ex": "Ad: “Wayland’s Best Eggs were recently judged ‘America’s Best Tasting Egg’ by the Professional Chefs of the American Culinary Institute. Look for the Wayland stamp on every egg.”",
+"com": "“America’s Best Tasting Egg” is a title but not the title of a person as defined for Degrees and Titles. However, the award was conferred by a (presumably) well-respected professional organization. Even so, the fact that the culinary “experts” liked these eggs best doesn’t mean you will or that you can afford them."
+},
+{
+"sec": "C",
+"head": "Example of Status involving an institution or organization",
+"ans": 5,
+"jr": false,
+"ex": "Ad: “Laboratory tests at a leading medical institution confirm that Alleve relieves headaches better than any other brand.”",
+"com": "This is an example of a “vague” appeal to authority. The “leading medical institution” is not named but still used as part of the Status technique."
+},
+{
+"sec": "C",
+"head": "Example of Status that cites a person within their area of expertise",
+"ans": 5,
+"jr": false,
+"ex": "Listing on EBay: “Lightweight boxing gloves for your son, endorsed by legendary boxer Joe Frazier, a quality item.”",
+"com": "We have no indication that Joe had anything to do with designing or testing the gloves."
+},
+{
+"sec": "C",
+"head": "Example of reverse Status",
+"ans": 5,
+"jr": false,
+"ex": "How can you like any piece by Wagner? Why, he was Hitler’s favorite composer.",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of No Technique rather than Status",
+"ans": 0,
+"jr": false,
+"ex": "Item in the athletic department’s newsletter: “The featured speaker at next week’s Sports Banquet will be football legend Bruce Smith.”",
+"com": "The speaker’s background makes him an appropriate choice for the audience."
+},
+{
+"sec": "C",
+"head": "Examples of No Technique rather than Status",
+"ans": 0,
+"jr": false,
+"ex": "After a Federal government study said that smoking is harmful to your health, I quit smoking right away.",
+"com": "Compare this example with example h on page C-8. There the title “Surgeon General” is used. Here the status of a “Federal government study” is applied. In both cases, the answer is No Technique because the person or institution cited does have expertise concerning the harmful effects of smoking."
+},
+{
+"sec": "C",
+"head": "Example of Degrees and Titles instead of Status",
+"ans": 3,
+"jr": false,
+"ex": "Ad: “Shaquille O’Neal, 13-time All-NBA Center, drinks Gatorade. Shouldn’t you?”",
+"com": "Shaq is given a title of attainment, “All-NBA Center,” which results from a vote of sportswriters or coaches. That ends any debate about whether he is famous enough that he doesn’t require a title to identify him."
+},
+{
+"sec": "C",
+"head": "Examples of Status instead of Degrees and Titles",
+"ans": 3,
+"jr": false,
+"ex": "Ad: “LeBron James drinks Gatorade. Shouldn’t you?”.",
+"com": "This ad assumes LeBron is so widely known and respected that no title is needed. Even if the ad said, “Basketball star LeBron James drinks Gatorade,” it is still Status because “basketball star” is not a title of attainment."
+},
+{
+"sec": "C",
+"head": "Examples of Status instead of Degrees and Titles",
+"ans": 3,
+"jr": false,
+"ex": "Ad for Proactiv acne cream: “Katy Perry, singer/songwriter. What’s the secret to her success? She’s Proactiv. Proactiv helps clear and prevent skin blemishes.”",
+"com": "“Singer/songwriter” is not a Title as defined for the Degrees and Title technique because anyone can slap that “title” in front of their name. To"
+},
+{
+"sec": "C",
+"head": "Example of Repetition of the company or product name",
+"ans": 6,
+"jr": false,
+"ex": "Wool carpet has everything that a carpet should have. Wool has a natural bounce in every fiber. Wool carpet has lasting beauty. Wool carpet has lasting color. Wool carpet resists flame. Wool carpet cleans easily. The answer is WOOL.",
+"com": "Although no specific product is mentioned, the ad hammers home the advantages of wool to make you more likely to buy a product made of wool the next time you shop."
+},
+{
+"sec": "C",
+"head": "Examples of Repetition not involving ads",
+"ans": 6,
+"jr": false,
+"ex": "And what represents the honor that is this nation? Our flag! What did five boys risk life and limb to lift over Iwo Jima? Our flag! What did Francis Scott Key see above Fort McHenry? Our flag! Sousa’s greatest march proclaimed the glory of – our flag! What should every American with red, white, and blue in their veins fight to protect now that liberals are assaulting it? Our flag!",
+"com": "This starts out like a patriotic speech in which techniques may legitimately be used. However, the reference to liberals assaulting the flag lowers this to political rhetoric."
+},
+{
+"sec": "C",
+"head": "Examples of Repetition not involving ads",
+"ans": 6,
+"jr": false,
+"ex": "Stephen arguing on the phone with Jessica: “Why don’t you ask Rhett? After all, isn’t Rhett your favorite? And didn’t you want Rhett to go instead of me? And hasn’t Rhett been the boy of your dreams all along. Well, I just hope you and Rhett are happy because you deserve each other.”",
+"com": "You’ve made your point, Stephen. You really don’t like Rhett!"
+},
+{
+"sec": "C",
+"head": "Examples of Repetition not involving ads",
+"ans": 6,
+"jr": false,
+"ex": "Magazine ad for Geico insurance in March, the month of the NCAA Basketball Tournament: “Switch. Swish. Save. While the adrenaline is up, and you’re putting together your bracket, find out how much you could save on car insurance with GEICO. Get a fast, free quote today.”",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Example of Repetition rather than Numbers",
+"ans": 6,
+"jr": false,
+"ex": "From a television ad: “7 is a lucky number. Amendment 7 would prevent the state legislature from raising your taxes without your approval. Amendment 7 would freeze your property tax at its present level. Amendment 7 would give control of our government back to the people. Vote for amendment 7.”",
+"com": "The number is repeated to imprint on listeners’ brains which amendment to vote for. The ad does not try to impress with a large number."
+},
+{
+"sec": "C",
+"head": "Example of Numbers rather than Repetition",
+"ans": 4,
+"jr": false,
+"ex": "Television ad: “Last week 70% of the viewers nationwide watched the debut of ABC’s new series, ‘Sam and Gloria.’ Tune in Monday at 9 pm to find out why 70% of the audience fell in love with ‘Sam and Gloria.’”",
+"com": "The number is included only twice. So Repetition does not apply."
+},
+{
+"sec": "C",
+"head": "Example of No Technique Rather Than Repetition",
+"ans": 0,
+"jr": false,
+"ex": "Teacher to the class in the last minute of class: “Johnny, what did I tell you would happen tomorrow?” Johnny: “We’re having a test on chapter ten.” Teacher: “Right, a test on chapter ten. What will you prepare for tonight, Sally?” Sally: “A test on chapter ten.”",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of Slogans as part of a longer ad",
+"ans": 7,
+"jr": false,
+"ex": "Ad: “Open your mind to the world. Select Netscape software for complete and total access to the entire World Wide Web.”",
+"com": "In this example, the slogan appears first."
+},
+{
+"sec": "C",
+"head": "Examples of Slogans as part of a longer ad",
+"ans": 7,
+"jr": false,
+"ex": "Ad in a computer magazine: “Let the PC world come to you. Copy and paste. Drag and drop. Switch between Mac and Windows applications easily. The new, faster Virtual PC for Mac Version 9 lets you run PC programs on your Mac. Microsoft. Your potential. Our passion.”",
+"com": "This ad places the slogan last where the listener is most likely to remember it: “Microsoft. Your potential. Our passion.” This is similar to Sophistical Formula except that the speaker closes with a slogan rather than a proverb."
+},
+{
+"sec": "C",
+"head": "Example of a political Slogan",
+"ans": 7,
+"jr": false,
+"ex": "Political candidate: “We must have equal rights for all Americans, not affirmative action for a few.”",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Example of No Technique rather than Slogans",
+"ans": 0,
+"jr": false,
+"ex": "After a patriotic speech urging everyone to do his duty, the president concludes with the statement, “We must fight to make the world safe for democracy.”",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of Technical Jargon in ads",
+"ans": 8,
+"jr": false,
+"ex": "Ad: “This new dress from Janis Kaye’s Originals contains a new fabric, dureneum, which keeps the cloth from shrinking and resists dirt completely.”",
+"com": "Who knows the chemical formula for dureneum? However, it sure sounds impressive."
+},
+{
+"sec": "C",
+"head": "Examples of Technical Jargon in ads",
+"ans": 8,
+"jr": false,
+"ex": "Golf club ad: “You can’t argue with physics. The new Jumbo driver puts more of the critical mass in the club head, which boosts the momentum at impact. The results are indisputable.”",
+"com": "While the language of this ad is not as technical as many others, it still tries to impress with its physics references."
+},
+{
+"sec": "C",
+"head": "Examples of Technical Jargon apart from ads",
+"ans": 8,
+"jr": false,
+"ex": "From a Commerce Department memorandum issued to the general public: “Although standard econometric techniques are not satisfactory for estimating a regional econometric policy model, an operational heuristic method can be used for making causal inferences of the impact of public works upon small economies.”",
+"com": "The key phrase is “issued to the general public.” If the target audience were economists, this would be No Technique."
+},
+{
+"sec": "C",
+"head": "Examples of Technical Jargon apart from ads",
+"ans": 8,
+"jr": false,
+"ex": "One neighbor to another: “You should get the Fabulay Carpet for your house because it has the new TUFFO which gives it extra strength.”",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Example of Technical Jargon in a general ad",
+"ans": 8,
+"jr": false,
+"ex": "Ad: “Intel’s newest Ethernet adapter for use with multi-station equipment takes network response to an even faster level. To learn more, visit us in cyberspace at our state-of-the-art website.”",
+"com": "Without an indication that the ad appeared in a computer magazine, this is Technical Jargon."
+},
+{
+"sec": "C",
+"head": "Example of Technical Jargon on an Internet site",
+"ans": 8,
+"jr": false,
+"ex": "Ad for a Math-Science Initiative",
+"com": "By putting the ad on a website, the Math-Science Initiative has no control over who sees it. So the equation with radical signs is used to impress a reader – adult or student – who has no clue as to how to solve the equation."
+},
+{
+"sec": "C",
+"head": "Examples of No Technique rather than Technical Jargon",
+"ans": 0,
+"jr": false,
+"ex": "Fellow members of the American Mathematical Society, I heartily endorse Professor Hill’s proposition of introducing limiting processes in calculus by using the Lipschitz condition rather than the traditional notions of delta and epsilon neighborhoods.",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of No Technique rather than Technical Jargon",
+"ans": 0,
+"jr": false,
+"ex": "Ad in a photography magazine: “Kodak EasyShare DX6490 zoom digital camera. It’s the first camera to unite a professional-quality Variogon 10X optical zoom lens with the exclusive Kodak color science image processing chip, for the finest details and richest, most accurate colors.”",
+"com": "The readers of a photography magazine presumably understand this jargon."
+},
+{
+"sec": "C",
+"head": "Example of Technical Jargon rather than Numbers",
+"ans": 8,
+"jr": false,
+"ex": "Ad in a daily newspaper: “The new Peach Computer has 256 meg of RAM, a CPU that operates at 8 gigahertz, a CRT monitor with 1000 lines of raster scan per second, and a disk drive with a density of 512 bytes per sector.”",
+"com": "Many numbers litter this ad. However, the numbers are part of the technical language and have little impact on their own. A computer illiterate person reading a newspaper doesn’t know whether 8 gigahertz is fast or not."
+},
+{
+"sec": "C",
+"head": "Example of Numbers rather than Technical Jargon",
+"ans": 4,
+"jr": false,
+"ex": "Ad: “We sold over 1,000,000 tubes of Beam toothpaste last year because we added a new ingredient, GK7.”",
+"com": "“GK7” is a technical term that means nothing to the average consumer. However, the ad is primarily bragging about the 1,000,000 tubes that were sold whether GK7 was the reason or not."
+},
+{
+"sec": "C",
+"head": "Example of Technical Jargon rather than Repetition",
+"ans": 8,
+"jr": false,
+"ex": "Ad: “Only Kelly Shoes are made from the exciting new material Corfam. Corfam shoes – only from Kelly.”",
+"com": "The primary appeal is “We’re the only ones using Corfam.” Since the material’s name is used only twice, Repetition. In Junior/Senior, if Corfam were used three times, the answer would be Repetition and Technical Jargon."
+},
+{
+"sec": "C",
+"head": "Examples of Sophistical Formula not in ads",
+"ans": 9,
+"jr": false,
+"ex": "Let’s not give up. True, we have tried everything. We have telephoned; we have knocked on his door; we have written to him. And we have not yet received a cent from him. But “where there’s a will, there’s a way.”",
+"com": "Other than quoting the proverb, the speaker gives no reason why further efforts should be made."
+},
+{
+"sec": "C",
+"head": "Examples of Sophistical Formula not in ads",
+"ans": 9,
+"jr": false,
+"ex": "Terry’s father was skeptical when Terry quit his job after 15 years to pursue a career in Real Estate sales. His father warned Terry: “Be careful. ‘Look before you leap.’”",
+"com": "Father’s advice might be good in a general way. However, he gives no specific pitfalls to avoid. He lumps them all into a saying."
+},
+{
+"sec": "C",
+"head": "Example of Sophistical Formula in an ad",
+"ans": 9,
+"jr": false,
+"ex": "A phone company ad: “You have had the same tired phone service for 55 years from AT&T. Isn’t it about time for a fresher approach? ‘Nothing ventured; nothing gained.’”",
+"com": "Is there any reason to change phone services other than satisfying a proverb? Better price or service maybe?"
+},
+{
+"sec": "C",
+"head": "Examples of Sophistical Formula in dialogs",
+"ans": 9,
+"jr": false,
+"ex": "Sandy: “Oh, gosh! Here comes Mr. S. I suppose he’ll be bringing more bad news.” Judy: “Why do you say that?” Sandy: “Because he never seems to have anything good to say and you know as well as I do, ‘It’s an ill wind that blows no good!’”",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Examples of Sophistical Formula in dialogs",
+"ans": 9,
+"jr": false,
+"ex": "“Will you kids get out of my kitchen! ‘Too many cooks spoil the broth.’” “But, Mother, you’ve always said, ‘Many hands make light work.’”",
+"com": "Dueling proverbs!"
+},
+{
+"sec": "C",
+"head": "Example of Slogans rather than Sophistical Formula",
+"ans": 7,
+"jr": false,
+"ex": "Vote for Peter Pilson, Progress for the 21st century.",
+"com": ""
+},
+{
+"sec": "C",
+"head": "Example of Sophistical Formula rather than Slogans",
+"ans": 9,
+"jr": false,
+"ex": "I know that when Wal-Mart comes to our town, they will drive other companies out of business. But you know what they say: You can’t stop progress.",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Pity for oneself",
+"ans": 1,
+"jr": false,
+"ex": "Student to teacher: “Please don’t give me an F! If I bring that home I’ll be grounded for a month and might even lose my job. Please give me another chance!”",
+"com": "Why didn’t you think of the consequences before the test and study harder?"
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Pity for someone else",
+"ans": 1,
+"jr": false,
+"ex": "Countless thousands are starving every day in the Neverlands of Australia. Send your money to save the hungry.",
+"com": "Why should I send money for this cause rather than hundreds of others that may be more deserving? How do I know the money will really help the starving?"
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Pity combined with emotional terms",
+"ans": 1,
+"jr": false,
+"ex": "Look into the face of the Arctic fox. Isn’t this a beautiful animal? Look at the eyes. They sparkle with life and love. How would you feel to know that hours after this film was taken, this fox was butchered and skinned so that your wife could have that fur around her neck?",
+"com": "This appeal even throws in a guilt trip at the end."
+},
+{
+"sec": "D",
+"head": "Example of subtle Appeal to Pity",
+"ans": 1,
+"jr": false,
+"ex": "During the trial, the defense lawyers made sure that the defendant’s wife and children sat close to the jury every day.",
+"com": "Ladies and gentlemen of the jury! Think long and hard before sending my client to jail. Imagine what will happen to his lovely family."
+},
+{
+"sec": "D",
+"head": "Example of indirect Appeal to Pity in an ad",
+"ans": 1,
+"jr": false,
+"ex": "Coors Beer ad: “A message of hope from Rosalie, who just learned to read at age 48. Because literacy is priceless, Coors has contributed $40 million to help America learn to read. Drink Coors.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of No Technique rather than Appeal to Pity",
+"ans": 0,
+"jr": false,
+"ex": "Judy, I know that you want to go to the movies with your friends, but you need to stay home tonight and watch your little brother. Dad and I have to go to Aunt Helen’s and help her out. She’s moving on Monday and needs help packing all her belongings.",
+"com": "This is not a general appeal for funds for a worthy cause directed to a mass audience. Aunt Helen faces a deadline and her niece, and her husband are the only ones (presumably) who can help her move."
+},
+{
+"sec": "D",
+"head": "Examples of No Technique rather than Appeal to Pity",
+"ans": 0,
+"jr": false,
+"ex": "Dad, may I cut the grass tomorrow? I have an important math test tomorrow and an English term paper is due. I need the time to do schoolwork today.",
+"com": "The student gives solid reasons for not cutting the grass today. And the student is not trying to get out of the job altogether, just asking for a postponement."
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Flattery",
+"ans": 2,
+"jr": false,
+"ex": "Form letter received through the mail: “Because you are one of our most valued customers, we are sending you for 10 days’ trial a new product we are introducing to the American market. If not satisfied, return after the trial period. If satisfied, kindly send payment.”",
+"com": "As a most valued customer, you wouldn’t be rude and turn down their offer, would you?"
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Flattery",
+"ans": 2,
+"jr": false,
+"ex": "Your taste in clothing is exceptional, young lady. It is a pleasure to wait on customers like you. Now try on this lovely blouse. It is somewhat expensive, but it matches your beautiful green eyes!",
+"com": "Good taste and beauty! How can you say no?"
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Flattery that does not involve buying something",
+"ans": 2,
+"jr": false,
+"ex": "Student to teacher: “Mr. Cheney, I’ve been thinking it over. I think your rule against chewing gum is a good rule after all. By the way, may I change seats with John?”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Ridicule",
+"ans": 3,
+"jr": false,
+"ex": "My worthy opponent says that he has gained valuable experience from his past campaigns. That’s true. He has gained a lot of experience – a lot of experience in losing.",
+"com": "You don’t want to vote for a loser. Even referring to “my worthy opponent” is sarcastic since the speaker obviously doesn’t consider the opponent a worthy adversary."
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Ridicule",
+"ans": 3,
+"jr": false,
+"ex": "Football coach to player: “Come on, Morgan. Tackle that man. You look like you’re trying out for the Ladies’ Powderpuff League.”",
+"com": "The coach tries to shame the player into doing better. However, the coach gives no constructive suggestion for tackling better."
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Ridicule in a review",
+"ans": 3,
+"jr": false,
+"ex": "The movie critic for the local newspaper reported: “I found the new Harry Trotter movie to be enjoyable if you’re looking for a place to take a nap. The star, Elmer Smith, has the talent of a trained chimp and his co-star, Wilma Baker, has the grace of a sloth. The script is excellent for swatting flies.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Prestige",
+"ans": 4,
+"jr": false,
+"ex": "Be the first kid on your block to play the new fun game Spaz!",
+"com": "You’ll become the coolest kid in the neighborhood, the envy of your friends!"
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Prestige",
+"ans": 4,
+"jr": false,
+"ex": "From a letter: “The Board of Directors of the Smithsonian Institute, acting at a special meeting on February 4, has voted to extend to you an invitation to become a charter member of the Smithsonian Institute. Upon receipt of your acceptance and $100 annual subscription, the Institute will release your name for publicity in area newspapers.”",
+"com": "For $100, you can be one of the select group of 250,000 potential members who were sent this same letter."
+},
+{
+"sec": "D",
+"head": "Examples of subtle Appeal to Prestige",
+"ans": 4,
+"jr": false,
+"ex": "Ad: “Walker milk – sold only at better food stores in your area.”",
+"com": "Buying Walker’s will give you the distinction of shopping at the “better stores.”"
+},
+{
+"sec": "D",
+"head": "Examples of subtle Appeal to Prestige",
+"ans": 4,
+"jr": false,
+"ex": "Ad: “Pearls ... irresistibly elegant ... the height of luxury. Considered more precious than gold. Mikimoto presents its exquisite collection at MB’s Trunk Showing.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Prestige outside of ads",
+"ans": 4,
+"jr": false,
+"ex": "Honey, we have to move into Horseshoe Acres now that you have joined the law firm. It’s the most elegant development in our community. Just think what your bosses will think of you then. Your star will surely rise in the company.",
+"com": "The husband appeals to his wife’s desire to achieve higher status at her new law firm."
+},
+{
+"sec": "D",
+"head": "Example of No Technique rather than Appeal to Prestige",
+"ans": 0,
+"jr": false,
+"ex": "A phone call: “Congratulations, Dr. Heimlich! The Board of Directors of the National Academy of Science has selected you as one of this year’s recipients of the Distinguished Scientist medal. All your expenses will be paid for your trip to Washington May 23 to receive the award at our annual banquet.”",
+"com": "The speaker is not selling anything but rather offering an award that doesn’t cost anything."
+},
+{
+"sec": "D",
+"head": "Example of No Technique rather than Appeal to Prestige",
+"ans": 0,
+"jr": false,
+"ex": "Sports reporter: “Xavier Carter won four gold medals at the NCAA Track and Field Championship. That puts him in an elite group of only two men who have accomplished this remarkable feat. The other one? The great Jesse Owens in 1936.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Flattery rather than Appeal to Prestige",
+"ans": 2,
+"jr": false,
+"ex": "From a letter: “Style is a reflection of your personality, taste, and intelligence. Your success is reflected in your style. Keeping this in mind, we’re proud to offer you the Executive Club Gold Card.”",
+"com": "While possessing an Executive Club Gold Card may bring you prestige in the future, the letter tries to persuade you to sign up by praising the personality, taste, intelligence, success, and style you have now."
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Prestige rather than Appeal to Flattery",
+"ans": 4,
+"jr": false,
+"ex": "From a letter: “We invite you to join our exclusive Executive Club Gold Card so that you can reap the benefits of the many privileges available only to this select group.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Prejudice for Something",
+"ans": 5,
+"jr": false,
+"ex": "During a political campaign, a salesman made a point of wearing a Republican badge when calling on his Republican clients and a Democratic badge when calling on Democratic clients.",
+"com": "The salesman wants his clients to like him better and therefore be more likely to buy his products."
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Prejudice for Something",
+"ans": 5,
+"jr": false,
+"ex": "José Rodriguez speaking to his boss, the head buyer: “Hey, Rafael, let’s think about this a bit. Hector Gonzalez sells a desk that is just about as good as the top company’s desk. You know, it took us a long time to get to this position of authority. We need to help the little guys, the minority vendors, like us. Let’s give the order to Hector.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Prejudice against Something",
+"ans": 5,
+"jr": false,
+"ex": "If you and Mr. Jones prefer this less expensive set, I’ll be happy to sell it to you. A lot of the poorer people are buying it.",
+"com": "The salesperson appeals to what he or she assumes is the Joneses prejudice against the poor."
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Prejudice against Something",
+"ans": 5,
+"jr": false,
+"ex": "A: “Let’s not go to Riveters Beauty Salon anymore.” B: “Why is that?” A: “They’ve hired an Iranian shampoo girl.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of subtle Appeal to Prejudice",
+"ans": 5,
+"jr": false,
+"ex": "Speaker addressing a meeting of the Conservative Club: “California’s overwhelmingly liberal Superior Court has gone far beyond the U.S. Supreme Court – at the expense of our children. We must work to get the liberal judges off the court.”",
+"com": "By using the “red flag” word “liberal,” the speaker appeals to the prejudice of the audience against liberals. The speaker does not discuss specific court rulings that he disagrees with but instead paints the court with the broad brush “overwhelmingly liberal.”"
+},
+{
+"sec": "D",
+"head": "Examples of subtle Appeal to Prejudice",
+"ans": 5,
+"jr": false,
+"ex": "We should have the party at Henry’s house. His mother is a stay-at-home mom. They always know some delicious party recipes.",
+"com": "The speaker presents a stereotype of the stay-at-home mom as someone who is a cooking expert. This thought is intended to feed into the audience’s presumed predisposition in favor of good food at a party."
+},
+{
+"sec": "D",
+"head": "Example of No Technique rather than Appeal to Prejudice",
+"ans": 0,
+"jr": false,
+"ex": "Principal addressing the faculty: “We have a handicapped student, Henry Roberson, who is in a wheelchair. You must let him sit right inside the door of the classroom and appoint a student in each class to help Henry with his books and movement in and out of the classroom.”",
+"com": "The principal does not have to make a case for treating the wheelchair-bound student differently. His needs are obvious."
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Ridicule rather than Appeal to Prejudice",
+"ans": 3,
+"jr": false,
+"ex": "Only uneducated, irresponsible idiots would vote for my opponent. Don’t become one of those idiots. Be intelligent. Vote for me!",
+"com": "The candidate ridicules people who favor his opponent. He does not appeal to the prejudice of the voters. Presumably no one thinks of himself as an idiot."
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Prejudice rather than Appeal to Ridicule",
+"ans": 5,
+"jr": false,
+"ex": "With his small, country town background, he certainly could never run an entire state competently.",
+"com": "The speaker appeals to the bias of voters against a “country boy.” He does not make a sarcastic remark or a joke about the candidate’s small town background."
+},
+{
+"sec": "D",
+"head": "Examples of Bargain Appeal",
+"ans": 6,
+"jr": false,
+"ex": "There’s no need to shop around wasting gas, time, and money. Come to us for all your needs at the very lowest prices in town! The lowest prices anywhere.",
+"com": "Maybe they don’t want you to waste time and gas shopping around because you’ll discover they aren’t offering the lowest prices."
+},
+{
+"sec": "D",
+"head": "Examples of Bargain Appeal",
+"ans": 6,
+"jr": false,
+"ex": "You can’t lose when you buy your furniture at Keshman’s. If you find any item advertised for less anywhere else, we’ll pay you back the difference between our price and theirs.",
+"com": "This sounds solid. However, before you put No Technique, ask yourself: should I take their word that they will pay me back the difference between their price and another store’s price? Unless I consult satisfied Keshman’s customers or the Better Business Bureau to verify that the store keeps its promise, I am falling for Bargain Appeal."
+},
+{
+"sec": "D",
+"head": "Examples of Bargain Appeal",
+"ans": 6,
+"jr": false,
+"ex": "From a letter sent to people across the nation: “Use the Executive Club Gold Card and pay no annual fee.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of Bargain Appeal",
+"ans": 6,
+"jr": false,
+"ex": "If you like pan pizza, you’ll just love our popular half price deal. Buy one large pan pizza for the regular price, and get a second pizza for half price.",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Example of indirect Bargain Appeal",
+"ans": 6,
+"jr": false,
+"ex": "You can quickly conquer your oil mileage problems with Sun Glow Supreme. It’ll give you the most mileage of all premium oils.",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of No Technique rather than Bargain Appeal",
+"ans": 0,
+"jr": false,
+"ex": "All four bids are alike in every respect except one – cost. Since all bidders are equally reputable, we’ll award the contract to the company whose cost is lowest.",
+"com": "You can’t argue against this logic. Presumably the reputations of the bidders have all been checked."
+},
+{
+"sec": "D",
+"head": "Examples of No Technique rather than Bargain Appeal",
+"ans": 0,
+"jr": false,
+"ex": "This new Buick Regency may sound like a plush automobile, but it fits my budget, I like its roominess, and it has a good repair record. I’m going to buy it.",
+"com": "Lowest price isn’t the only consideration. This car’s price is within the range the buyer can afford, and the Regency has appealing assets."
+},
+{
+"sec": "D",
+"head": "More Examples of No Technique rather than Bargain Appeal",
+"ans": 0,
+"jr": false,
+"ex": "We think that the merchandise we are showing is the highest quality around, and our prices are right. We invite you to compare our products and prices with any other store in town.",
+"com": "This salesperson is not pressuring you to make an immediate decision. If you check other outlets and find that this deal is the best for you, you’ll come back and buy."
+},
+{
+"sec": "D",
+"head": "More Examples of No Technique rather than Bargain Appeal",
+"ans": 0,
+"jr": false,
+"ex": "The quality of both these pieces of material is about the same, but A’s is 4 cents per yard cheaper than B’s. Unless you can think of a better reason, let’s buy A’s.",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of Folksy Appeal",
+"ans": 7,
+"jr": false,
+"ex": "Channel 8, your neighborhood station.",
+"com": "Unless you live within a few blocks of the station, they aren’t really your neighbors. But you can count on them as you do your real neighbors."
+},
+{
+"sec": "D",
+"head": "Examples of Folksy Appeal",
+"ans": 7,
+"jr": false,
+"ex": "Come on over to Used Car Heaven. Friendly people will help choose the right car for you. Come join our family of customers.",
+"com": "“Friendly” better mean lower prices and improved service if they want me to join their “family.”"
+},
+{
+"sec": "D",
+"head": "Example of Folksy Appeal that focuses on a particular person",
+"ans": 7,
+"jr": false,
+"ex": "Ad showing a picture of Jeff King: “Planning for your financial future means looking at your needs from every perspective. So let Financial Representative Jeff King put the Northwestern Mutual Financial Network to work for you. Jeff will work with you like one of your own employees. He will get to know your operation so that you can feel comfortable with the strategies he recommends.”",
+"com": "Try to find another company with a Jeff King!"
+},
+{
+"sec": "D",
+"head": "Example of Folksy Appeal that offers individual attention",
+"ans": 7,
+"jr": false,
+"ex": "Are you tired of all the red tape and hassle that goes along with purchasing a new automobile? Come to Bill Edsel’s Chevrolet where our courteous sales people will help you find just the right car for you.",
+"com": "Take all the time you need! Our staff will work with you no matter how long it takes. You won’t find such patience anywhere else."
+},
+{
+"sec": "D",
+"head": "Example of Folksy Appeal in a slogan",
+"ans": 7,
+"jr": false,
+"ex": "Ad: “Fly the friendly skies of United.”",
+"com": "This example embodies two techniques. In Section C, the answer is Slogans. In D, it is Folksy Appeal."
+},
+{
+"sec": "D",
+"head": "Example of Folksy Appeal in politics",
+"ans": 7,
+"jr": false,
+"ex": "Political speaker: “His hobbies show what a regular guy our candidate is. A lot of people have expensive hobbies, but his are simple and down to earth. He likes to go to the kitchen and cook up a tasty meal for his friends. Even the things he cooks are a clue to the kind of man he is. Nothing fancy – just good honest American food.”",
+"com": "We’re not electing him to be our cook. Where does he stand on the issues?"
+},
+{
+"sec": "D",
+"head": "Example of No Technique rather than Folksy Appeal",
+"ans": 0,
+"jr": false,
+"ex": "Sue, I’ve been your friend since childhood. We’ve shared many good times. Our children have grown up together. You’re overwhelmed by your professional and personal responsibilities. You should seriously consider quitting your job.",
+"com": "The speaker really is a friend and tells Sue only to “seriously consider” quitting her job. Even if she said, “You should quit your job,” this would still be No Technique. The friend gains nothing for herself by offering this advice. Elementary players would be helped if the last sentence were worded, “I think you should seriously consider quitting your job.”"
+},
+{
+"sec": "D",
+"head": "Examples of Join the Bandwagon Appeal",
+"ans": 8,
+"jr": false,
+"ex": "Everywhere I look I see maxi-coats this winter. Dad, I’ve just GOT to have one.",
+"com": "Dad, you don’t want your beloved daughter to be the only girl in school without a maxi-coat, do you?"
+},
+{
+"sec": "D",
+"head": "Examples of Join the Bandwagon Appeal",
+"ans": 8,
+"jr": false,
+"ex": "Man to his wife in bookstore: “This book has sold a million copies. Let’s buy it and we’ll both read it.”",
+"com": "This is similar to Numbers (Section C). However, just because a book is a best seller, that doesn’t mean that you will enjoy it."
+},
+{
+"sec": "D",
+"head": "Example of Join the Bandwagon Appeal in a TV ad",
+"ans": 8,
+"jr": false,
+"ex": "Ad: “Watch Jane Pauley and Stone Phillips on NBC, America’s News Leader.”",
+"com": "“America’s News Leader” implies that NBC is the popular network for news. And, of course, if NBC is the most-watched news source, then it must be the best. Get on board!"
+},
+{
+"sec": "D",
+"head": "Example of Join the Bandwagon Appeal in the form of limited space available",
+"ans": 8,
+"jr": false,
+"ex": "Ad: “February’s family ski trip to Italy is nearly sold out. Only a few spots are left. You better call the Ski Club this weekend and get in on the fun.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of No Technique rather than Join the Bandwagon Appeal",
+"ans": 0,
+"jr": false,
+"ex": "Six out of ten viewers in our city who watch television at 6 p.m. watch the Channel 4 news.",
+"com": "There is no indication that this is an ad for Channel 4. It may be a statement in an independent report on TV ratings in the area or in a newspaper article about the report."
+},
+{
+"sec": "D",
+"head": "Examples of No Technique rather than Join the Bandwagon Appeal",
+"ans": 0,
+"jr": false,
+"ex": "I have just finished reading John Grisham’s book The Firm that has been the number one seller for three weeks now. I thoroughly enjoyed it. Would you like to borrow it?",
+"com": "This is not a sales pitch. It is just an offer from a friend."
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Practical Consequences not in ads",
+"ans": 9,
+"jr": false,
+"ex": "Mother to Son: “John, if you don’t dry the dishes and put them away correctly, you will not go to the Springsteen Concert.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of Appeal to Practical Consequences not in ads",
+"ans": 9,
+"jr": false,
+"ex": "United States Ambassador to France: “If you do not let us base our nuclear missile sites within your borders, we would be forced to raise the import tax on all the goods we import from your nation.”",
+"com": "And if you still won’t cooperate, we’ll stop drinking French wine!"
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Practical Consequences in ads",
+"ans": 9,
+"jr": false,
+"ex": "Ad: “Put your business into overdrive by attracting new customers and driving existing ones back for more. For a special offer, visit www.usps.com.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Practical Consequences as Appeal to Fear",
+"ans": 9,
+"jr": false,
+"ex": "Insurance agent to store owner: “Billy’s Bar down the block just burned down. He’s wiped out. Don’t you think you should have additional insurance protection in case the same thing should happen to you?”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Practical Consequences as Appeal to Hope",
+"ans": 9,
+"jr": false,
+"ex": "Ad for the Indiana lottery: “Jan Simmons of Fort Wayne is set for life after winning $2,000,000. The same good fortune can happen to you!.”",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Pity rather than Appeal to Practical Consequences",
+"ans": 1,
+"jr": false,
+"ex": "Senator: “If we don’t pass this emergency Defense Department budget bill, our troops in the Middle East will have to get by with less food and water. Their tanks will run out of gas in the desert and those manning the tanks will be picked off like flies.”",
+"com": "The speaker asks his fellow legislators to have pity on the soldiers who will not be able to defend themselves (supposedly) without additional money. The senators will be far from the danger zone – the dangerous consequences will not affect them."
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Practical Consequences rather than Appeal to Pity",
+"ans": 9,
+"jr": false,
+"ex": "Democratic Senator to his fellow Democratic Senators in a private meeting: “If we don’t vote for more money for the troops in Iraq, we will pay the price at the polls in November.”",
+"com": "This Senator argues for what is best for the political future of himself and his listeners."
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Practical Consequences rather than Bargain Appeal",
+"ans": 9,
+"jr": false,
+"ex": "Buy one of the new U.S. Mint Silver Eagle coins. They will only grow in value.",
+"com": "The example implies that you will earn a profit by selling the coins at a higher price in the future. Even if this were true, couldn’t I make more money by investing in something else? This example is appropriate for Junior/Senior only."
+},
+{
+"sec": "D",
+"head": "Examples of No Technique rather than Appeal to Practical Consequences",
+"ans": 0,
+"jr": false,
+"ex": "The way I see it, you people can choose either the Republican or the Democrat. You, however, must decide which person best meets the needs of our state in the future. All party-bashing aside, you must figure out which of these two has placed our state first and party affiliation second. Then make your choice.",
+"com": ""
+},
+{
+"sec": "D",
+"head": "Examples of Passing from the Acceptable to the Dubious",
+"ans": 10,
+"jr": false,
+"ex": "Stay healthy. Take mild exercise every day. Walk whenever possible. Eat balanced meals. Get restful sleep on ’Nities Sleep-well Mattress.",
+"com": "“Stay healthy.” Sure. “Take mild exercise every day.” Good idea. “Walk whenever possible.” Sound advice. “Eat balance meals.” Everybody wants to do that. “Get restful sleep on ‘Nities Sleep-well Mattress.” Of cour… wait a minute!"
+},
+{
+"sec": "D",
+"head": "Examples of Passing from the Acceptable to the Dubious",
+"ans": 10,
+"jr": false,
+"ex": "It is your right to vote. Democracy is built on the principle of free and frequent elections. When the people do not exercise their rights, democracy is fading. Cast your vote this fall for Elvis Wayne.",
+"com": "You’ve convinced me to vote. But why should I vote for Elvis?"
+},
+{
+"sec": "D",
+"head": "Example of Appeal to Flattery rather than Passing from the Acceptable to the Dubious",
+"ans": 2,
+"jr": false,
+"ex": "Mary, you are such an expert here. Your stuff always comes out looking super. You have that creative touch. Our boss needs this presentation ready by Friday. Can you help me get it done by Thursday night?",
+"com": "The speaker does throw in a “zinger” at the end after buttering up Mary. However, the first three sentences do not express general truths but rather the speaker’s favorable (and individual) opinions about Mary."
+},
+{
+"sec": "D",
+"head": "Example of Passing from the Acceptable to the Dubious rather than Appeal to Flattery",
+"ans": 10,
+"jr": false,
+"ex": "“Intelligent people want to learn as much as possible about the world they live in. Dedicated people want to do superior work. The Wall Street Journal offers intelligent, dedicated people the information they need to progress in their careers.”",
+"com": "Two acceptable general statements precede the dubious one."
+},
+{
+"sec": "D",
+"head": "Example of Join the Bandwagon Appeal rather than Passing from the Acceptable to the Dubious",
+"ans": 8,
+"jr": false,
+"ex": "Ad: “Drink Pepsi, the most popular drink of your generation!”",
+"com": "Most people drink Pepsi. So should you!"
+},
+{
+"sec": "D",
+"head": "Example of Passing from the Acceptable to the Dubious rather than Join the Bandwagon Appeal",
+"ans": 10,
+"jr": false,
+"ex": "Today’s big trend is toward a new, more lively leisure. People are getting more out of life. This is thinking young. Join the fun. Think young. Say, “Pepsi, please!”",
+"com": "The first four sentences invite you to get in step with your contemporaries. However, the form of the example fits Acceptable to Dubious because the opening statements gain your agreement before the product is introduced at the end."
+},
+{
+"sec": "E",
+"head": "Example of Concurrency with a positive conclusion",
+"ans": 1,
+"jr": false,
+"ex": "All the schools that won the Purple Star Award had female principals, so women must make better principals than men.",
+"com": "The speaker asserts that while they had female principals, the schools won awards. Although the principal undoubtedly has an impact on school success, the award recognizes the overall merit of the school. This includes the achievements of the faculties and student bodies."
+},
+{
+"sec": "E",
+"head": "Example of Concurrency with a negative conclusion",
+"ans": 1,
+"jr": false,
+"ex": "When Gerry was chairman of the department, serious corruption was uncovered in the detective bureau. We don’t want a person like that as our new boss.",
+"com": "Perhaps Gerry – rather than causing the corruption – should be given credit for uncovering the problem."
+},
+{
+"sec": "E",
+"head": "Example of Concurrency applied to coincidental events",
+"ans": 1,
+"jr": false,
+"ex": "Mayor Enrique really brings disasters with him. He is now mayor of Miami as Hurricane Andrew destroys southern Dade County, just like he was mayor of Biloxi, Mississippi, when hurricane Camille wiped out that city.",
+"com": "The mayor can‘t control hurricanes. His administration’s response to the disasters is fair game for discussion."
+},
+{
+"sec": "E",
+"head": "Example of No Technique rather than Concurrency",
+"ans": 0,
+"jr": false,
+"ex": "The daughter was in the house when the father was murdered. She should be questioned about the crime.",
+"com": "The speaker does not claim that the daughter murdered her father. That would be Concurrency. Instead, it’s logical that she might provide useful information about the crime."
+},
+{
+"sec": "E",
+"head": "Example of Concurrency rather than No Technique",
+"ans": 1,
+"jr": false,
+"ex": "During Mayor Gordon’s first term, corruption in city government has decreased by 50%. We need to reelect him.",
+"com": "As a general rule, the example must give explicit evidence that a connection exists between the two concurrent events. In this case, no evidence is presented that the mayor rooted out the corruption. It could have been a newspaper reporter or an investigation started by the previous mayor. So the answer in this case is Concurrency, not No Technique."
+},
+{
+"sec": "E",
+"head": "Example of Post Hoc with a positive conclusion",
+"ans": 2,
+"jr": false,
+"ex": "Sarah got her hair styled by Sassoon on Saturday, then shot her lowest score ever in golf. Sassoon styled her hair again today, so I’m expecting her to shoot well in the tournament tomorrow.",
+"com": "Since there is no logical reason why Sarah’s hair style would affect her golf game, coincidence is the real explanation."
+},
+{
+"sec": "E",
+"head": "Example of Post Hoc with a negative conclusion",
+"ans": 2,
+"jr": false,
+"ex": "Senator Brown: “I feel that Congress should fund the new Medicaid Program through a cut in the Defense budget.” Senator Long: “Every time the U.S. makes a cut in the Defense budget, the Russians develop a new weapon. We cannot afford to add to the Russian arsenal by making such a move.”",
+"com": "Senator Long’s response can be rephrased as, “After the U.S. makes a cut in the Defense budget, the Russians develop a new weapon.” It is possible they revise their military plans in response to U.S. decisions. However, Long gives no evidence that this is the case."
+},
+{
+"sec": "E",
+"head": "Example of Concurrency rather than Post Hoc",
+"ans": 1,
+"jr": false,
+"ex": "Statement by a candidate at a political debate: “Since my opponent became mayor, our city has lost over 20,000 jobs.”",
+"com": "The word “since” is ambiguous. In this case, it has the sense of “while.” What the statement means is, “During the time my opponent has been mayor, our city has lost over 20,000 jobs.” So Concurrency is the Technique since many national and even international factors affect a city’s economy. Limit examples like this to Junior/Senior Divisions."
+},
+{
+"sec": "E",
+"head": "Example of Post Hoc rather than Concurrency",
+"ans": 2,
+"jr": false,
+"ex": "Statement in an article critical of the previous mayor: “Since she left office, the economy has improved.”",
+"com": "Here the word “Since” means “After.” So Post Hoc applies because the writer implies that the mayor’s departure caused the subsequent improvement."
+},
+{
+"sec": "E",
+"head": "Example of No Technique rather than Post Hoc",
+"ans": 0,
+"jr": false,
+"ex": "Jackson was seen running from the building after the fire broke out. He should be questioned about what happened.",
+"com": "This is a reasonable suggestion that does not accuse Jackson of setting the fire."
+},
+{
+"sec": "E",
+"head": "Example of No Technique rather than Post Hoc",
+"ans": 0,
+"jr": false,
+"ex": "Since the Three Mile Island nuclear plant scare, over three times the normal rate of people from that area have contracted some form of cancer. It seems to me that there may be some sort of connection.",
+"com": "The speaker suggests a hypothesis for investigation without drawing a conclusion."
+},
+{
+"sec": "E",
+"head": "Examples of Selected Instances justifying a general statement",
+"ans": 3,
+"jr": false,
+"ex": "“Construction workers don’t need more benefits,” said the National Union Representative. “Why, carpenters in Florida make $12 per hour and bricklayers in Pennsylvania have the best pension plan in the United States.”",
+"com": "A National Union Representative can be expected to know benefit statistics across all states. This representative selects two instances of workers with good plans to justify the general statement, “Construction workers don’t need more benefits.”"
+},
+{
+"sec": "E",
+"head": "Examples of Selected Instances justifying a general statement",
+"ans": 3,
+"jr": false,
+"ex": "Who got the United States into World War I? Woodrow Wilson, a Democrat. Who took us into World War II? Franklin Roosevelt, a Democrat. Who involved us in the Korean War? Harry Truman, a Democrat. How can any peace-loving American vote for a Democrat?",
+"com": "The general statement is implied here: “Every U.S. involvement in a war occurred during the administration of a Democratic president.” However, the speaker ignores Democratic presidents (such as Grover Cleveland)"
+},
+{
+"sec": "E",
+"head": "Examples of Selected Instances justifying a person’s decision",
+"ans": 3,
+"jr": false,
+"ex": "Judy Benjamin called to tell her mother she was joining the Army. “The recruiter showed me the pictures of the condos, the sailboats, and the shops. He said I could earn a high salary. He described the superior medical benefits. I couldn’t resist.”",
+"com": "Selected Instances was utilized first by the recruiter and then by Judy to explain her decision to her mother."
+},
+{
+"sec": "E",
+"head": "Examples of Selected Instances justifying a person’s decision",
+"ans": 3,
+"jr": false,
+"ex": "Ad for a motel chain: “A survey of motel users showed that our customers rated the comfort of our rooms higher than Marriott’s, our maid service more efficient than Howard Johnson’s, and our reservation system better than Holiday Inn’s.”",
+"com": "The ad presents examples where this chain rated higher than one other competitor. It does not mention how many competitors it trailed in each category."
+},
+{
+"sec": "E",
+"head": "Example of Selected Instances with only one example",
+"ans": 3,
+"jr": false,
+"ex": "Our Hull Craft boats are clearly the best buys on the market. At the recent International Trade Show, our Hull Craft Seasport model was chosen as the most stunning new hull design.",
+"com": ""
+},
+{
+"sec": "E",
+"head": "Example of No Technique rather than Selected Instances",
+"ans": 0,
+"jr": false,
+"ex": "Several magazines I’ve read in recent years have talked about the positive effects of taking high amounts of Vitamin C during the winter cold season. Even my friend Joan says that she has been free from colds for the last three years because of her intake of Vitamin C. I think I’m going to try taking a lot of Vitamin C this year.",
+"com": "The speaker gives good reasons to “try” Vitamin C. She does not say, “Vitamin C will definitely improve my health.”"
+},
+{
+"sec": "E",
+"head": "Example of Hasty Generalization",
+"ans": 4,
+"jr": false,
+"ex": "Flibberdee, the produce buyer for Pivlux, examined the first three pieces of corn from the new farm manager. Flibberdee said, “This is the best corn I have seen for a long time. We will take immediate shipment of all 28 truckloads.”",
+"com": "Three pieces of corn are excellent. So all 28 truckloads must be good."
+},
+{
+"sec": "E",
+"head": "Example of Hasty Generalization based on a single example",
+"ans": 4,
+"jr": false,
+"ex": "I couldn’t understand the professor’s lecture on analogies. He’s a very poor teacher.",
+"com": ""
+},
+{
+"sec": "E",
+"head": "Example of Concurrency rather than Hasty Generalization",
+"ans": 1,
+"jr": false,
+"ex": "From October to June when college is in session, the monthly auto accident rate in Kent is much higher than it is for the summer months. It is obvious that students are responsible for the high accident rate.",
+"com": "The speaker draws the general conclusion that “students are responsible for the high accident rate.” However, the “reasoning” behind the deduction is that the accident rate increased during the time that college is in session."
+},
+{
+"sec": "E",
+"head": "Example of Hasty Generalization rather than Concurrency",
+"ans": 4,
+"jr": false,
+"ex": "My friend Joan was in an auto accident caused by a college student. Sam had the same experience. College students are the worst drivers.",
+"com": "This general conclusion is based on two accidents involving college students."
+},
+{
+"sec": "E",
+"head": "Example of Post Hoc rather than Hasty Generalization",
+"ans": 2,
+"jr": false,
+"ex": "“It’s true that standing armies produce wars,” said the professor. “Before every war in history, there have been armed soldiers on both sides ready for combat.”",
+"com": "The general statement is “standing armies produce wars.” The professor “justifies” the conclusion by implying that nations go to war after developing ready armies."
+},
+{
+"sec": "E",
+"head": "Example of Hasty Generalization rather than Post Hoc",
+"ans": 4,
+"jr": false,
+"ex": "High school history student: “I’ve noticed an historical trend. Just before World War I, all European nations increased the size of their armies. Then the same thing happened in the years leading up to World War II. Standing armies cause wars.”",
+"com": ""
+},
+{
+"sec": "E",
+"head": "Example of Selected Instances rather than Hasty Generalization",
+"ans": 3,
+"jr": false,
+"ex": "Fact: Ford Pintos exploded upon impact. Fact: GM put Chevy V-8 engines into their Oldsmobile’s and Cadillac’s without telling the owners. Fact: Chrysler had to secure Federal government loans to keep from going bankrupt. How can anyone trust American-made cars?",
+"com": "The conclusion is stated last. However, this is Selected Instances because the speaker attempts to justify a prior belief by citing negative examples and ignoring positive evidence about U.S. cars."
+},
+{
+"sec": "E",
+"head": "Examples of Hasty Generalization rather than Selected Instances",
+"ans": 4,
+"jr": false,
+"ex": "I’ve bought several things advertised on TV and have never yet been satisfied with one of these products. TV ads always lie about their products.",
+"com": "Presumably the speaker had no preconceived notion about TV ads, or he would not have purchased any TV-advertised products in the first place. However, dissatisfied with the products, he generalizes that “TV ads always lie about their products.”"
+},
+{
+"sec": "E",
+"head": "Examples of Hasty Generalization rather than Selected Instances",
+"ans": 4,
+"jr": false,
+"ex": "I have had back pain for several years. My doctor has been telling me that the only cure is an operation, but I was afraid. Then I met a lady in the waiting room of his office who had had a similar operation. She is in a wheelchair for the rest of her life. She told me about another person who also was crippled by the operation. I told my doctor I’ll live with the pain.",
+"com": "This is not a “coldly calculating” conclusion (Selected Instances) but rather has “an emotional basis” (Hasty Generalization) in response to the sad stories told by the woman in the wheelchair."
+},
+{
+"sec": "E",
+"head": "Example of Selected Instances rather than Hasty Generalization",
+"ans": 3,
+"jr": false,
+"ex": "Kansas City has got to be the dirtiest city in America. Look at the trash on Jayhawk Avenue and the filth on Seventh Street.",
+"com": ""
+},
+{
+"sec": "E",
+"head": "Example of Hasty Generalization rather than Selected Instances",
+"ans": 4,
+"jr": false,
+"ex": "A tourist on her first trip to Kansas City: “I’ve been here less than 48 hours and already I’m disgusted by the filth. This morning there was trash all along the street in front of our hotel. Last night I had to step around debris on Seventh Street.”",
+"com": "Since she had never been there before, the tourist had no prior knowledge of Kansas City’s cleanliness."
+},
+{
+"sec": "E",
+"head": "Examples of No Technique rather than Hasty Generalization",
+"ans": 0,
+"jr": false,
+"ex": "Woman to her brother about their elderly father: “I’m getting worried about Dad. Yesterday when I visited him, he dropped a glass and couldn’t seem to concentrate on our conversation. We need to monitor him closely. He may be developing Alzheimer’s Disease.”",
+"com": "The incidents mentioned are cause for concern. The speaker does not claim that her father has the disease, just that further observation is needed."
+},
+{
+"sec": "E",
+"head": "Examples of No Technique rather than Hasty Generalization",
+"ans": 0,
+"jr": false,
+"ex": "Michael Jordan returned to basketball after playing baseball for a year-anda-half. His team has just won six games in a row. Jordan still has that old magic on the court.",
+"com": "It is reasonable that a great player’s return to the lineup would have a beneficial impact on a team’s play. Also the speaker does not claim that Jordan’s team will win the championship."
+},
+{
+"sec": "E",
+"head": "Examples of Faulty Analogy with a positive conclusion",
+"ans": 5,
+"jr": false,
+"ex": "I greatly enjoyed Stephen King’s Pet Sematary so you can be sure that his newest effort, The Talisman, will be just as good.",
+"com": "One King novel was good. So the other one will be also."
+},
+{
+"sec": "E",
+"head": "Example of Faulty Analogy with a negative conclusion",
+"ans": 5,
+"jr": false,
+"ex": "We can’t vote for a divorced man for president. If he can’t manage his own private life, how can he run the country?",
+"com": "Lack of success in one area of life means a person cannot be successful in another area?"
+},
+{
+"sec": "E",
+"head": "Example of Faulty Analogy listing several similarities",
+"ans": 5,
+"jr": false,
+"ex": "Look, Jones played at USC and now Smith is there. Jones played running back; that is Smith’s position. Jones played at 220 pounds; that is Smith’s exact weight. Jones became an All-American. Smith will too.",
+"com": ""
+},
+{
+"sec": "E",
+"head": "Example of Faulty Analogy with a debatable metaphor or simile",
+"ans": 5,
+"jr": false,
+"ex": "Ad: “Beer is like sunshine. Without sunshine your day is spoiled. Without beer, especially Steuben’s, your day is a loss.”",
+"com": "Even beer drinkers would question whether “beer is like sunshine.” Even accepting the simile, the conclusion that a day is ruined without beer does not follow."
+},
+{
+"sec": "E",
+"head": "Example of Concurrency rather than Faulty Analogy",
+"ans": 1,
+"jr": false,
+"ex": "I will always remember the Chicago Cubs of 1989. Not only were the Cubbies great that year, but I also fell madly in love with a wonderful girl. I’ll always be grateful to the Cubs for my marriage.",
+"com": "The speaker claims that the Cubs’ success was instrumental in his finding the right wife."
+},
+{
+"sec": "E",
+"head": "Example of Faulty Analogy rather than Concurrency",
+"ans": 5,
+"jr": false,
+"ex": "I will always remember the Chicago Cubs of 1989. Not only were the Cubbies great that year, but I also fell madly in love with a wonderful girl. I’m glad the Cubs are doing well again this year because my love life certainly needs a boost.",
+"com": "The speaker does not claim a cause-effect relationship between the Cubs’ good play and his own romantic success. Instead, this example takes the form of, “This year and 1989 are alike in that the Cubs do well. So this year will also be like 1989 in that I will find romance.”"
+},
+{
+"sec": "E",
+"head": "Example of Post Hoc rather than Faulty Analogy",
+"ans": 2,
+"jr": false,
+"ex": "We lost today’s game because we played Giantville last week. If we had played an easier opponent last week, we would have won today.",
+"com": "The speaker claims that the earlier game caused today’s loss. If evidence were given such as the star player being hurt against Giantville or the team’s lingering fatigue from the effort of that game, the answer might be No Technique. Instead, the claim is that simply playing Giantville last week doomed us to defeat this week."
+},
+{
+"sec": "E",
+"head": "Example of Faulty Analogy rather than Post Hoc",
+"ans": 5,
+"jr": false,
+"ex": "This year our team has lost every game in which they have been ahead at the half. In the one game they won, they were behind at the half. Today they are behind at the half, so we’ll win.",
+"com": "The speaker is not advocating that the team intentionally fall behind at halftime. In other words, losing at the half is not the cause of their victories. Instead, the example fits the Faulty Analogy structure: This game is like each of our victories in that our team is behind at halftime. So this game is analogous to the earlier games in that our team will prevail."
+},
+{
+"sec": "E",
+"head": "Example of Hasty Generalization rather than Faulty Analogy",
+"ans": 4,
+"jr": false,
+"ex": "I don’t know anything about the other states, but Tompkins in Georgia, Russell in Wyoming, and Miller in California were all lieutenant governors before becoming governor. They are all rated highly for their performances leading their states. Obviously former lieutenant governors make the best governors.",
+"com": "The speaker generalizes from three cases."
+},
+{
+"sec": "E",
+"head": "Example of Faulty Analogy rather than Hasty Generalization",
+"ans": 5,
+"jr": false,
+"ex": "An ad for Jones, who is running for governor: “She was voted the most effective judge in the state by the Bar Association. Then in the state legislature, she was voted Legislator of the Year. As Lieutenant Governor, she brought more industry to the state than any lieutenant governor in history. Obviously, she will make a great Governor.”",
+"com": "The argument here is essentially, “She was good in position A. So she’ll be good in position B.” But position B may require different skills from position A. Serving as a judge or legislator or lieutenant governor is only partly analogous to being governor. Some aspects of each job (such as serving the public) are the same but the challenges of governorship are much different from the demands of the other roles. In short, success in the other positions does not guarantee effectiveness as governor. The example is not Hasty Generalization because no generalization is stated."
+},
+{
+"sec": "E",
+"head": "Example of Faulty Analogy rather than Division",
+"ans": 5,
+"jr": false,
+"ex": "Miami, Florida, and Florida State are among the football elite of the nation. They are a dominating force every year. I’m looking forward to seeing the University of Central Florida play this week. They must be awesome, too.",
+"com": "The speaker may seem to say that the whole of Florida produces excellent teams and therefore every team in Florida is good. This might make more sense if applied to players. (“Florida leads the nation in producing Division I football players. So Adams must be good because he’s from Florida.”) However, each team forms a whole within itself but not with other teams. Instead, the structure of the example is that of Faulty Analogy: Central Florida is like Miami, Florida, and Florida State in that they are a Florida school. Therefore, they will be good in football like the others."
+},
+{
+"sec": "E",
+"head": "Example of Division rather than Faulty Analogy",
+"ans": 7,
+"jr": false,
+"ex": "Miami and Florida State belong to the Atlantic Coast Conference, the best in the country. So they will both do well in football this year.",
+"com": "The conference is good and so each team in it is good."
+},
+{
+"sec": "E",
+"head": "Examples of No Technique rather than Faulty Analogy",
+"ans": 0,
+"jr": false,
+"ex": "School counselor to a distraught student: “I know you’re worried about taking algebra II next year. Many students in your situation feel the same way. There’s really nothing to be concerned about because you’ve done so well in algebra I this year.”",
+"com": "It makes sense that a student who does well in algebra I should also do well in algebra II. The counselor does not say, “You made an ‘A’ in algebra I; so I’m sure you’ll also make an ‘A’ in algebra II.”"
+},
+{
+"sec": "E",
+"head": "Examples of Composition",
+"ans": 6,
+"jr": false,
+"ex": "The choral director said, “John and Bill both have superior singing voices. They’ll make a great duet for our school play.”",
+"com": "The choral director should know better. Many problems could develop: their voices don’t blend together; both want to be the lead; they can’t agree on selections to sing, and so on."
+},
+{
+"sec": "E",
+"head": "Examples of Composition",
+"ans": 6,
+"jr": false,
+"ex": "We use only the finest ingredients in all our candies to be certain that every box you buy will be the freshest and tastiest that you’ve ever eaten.",
+"com": "Without knowing what the ingredients are, how do we know the candies will be the “tastiest that you’ve ever eaten”? And even if you know what the ingredients are, you might not like the taste of the mixture."
+},
+{
+"sec": "E",
+"head": "Examples of No Technique rather than Composition",
+"ans": 0,
+"jr": false,
+"ex": "Mitch is the best soccer goalie around here. Sam is last year’s outstanding forward. By joining our team, they’ve heightened everyone’s expectations of competing for the city championship.",
+"com": "Adding two excellent players should make the team more competitive. The speaker does not conclude that the team will compete for the championship but just that they will do better, which is a reasonable expectation."
+},
+{
+"sec": "E",
+"head": "Examples of No Technique rather than Composition",
+"ans": 0,
+"jr": false,
+"ex": "I'm making a smoothie for breakfast. I'm putting in my favorite vegetables, kale and spinach, and I'm adding a banana. It will be nutritious. Would you like some?",
+"com": "The speaker claims only that the smoothie is nutritious, which is reasonable since all the ingredients are nutritious."
+},
+{
+"sec": "E",
+"head": "Example of Division with a positive conclusion",
+"ans": 7,
+"jr": false,
+"ex": "Joe must be good soccer player. He was on West View High School’s team the year they won the state championship.",
+"com": "Did it occur to you that Joe may have sat on the bench all year?"
+},
+{
+"sec": "E",
+"head": "Example of Division with a negative conclusion",
+"ans": 7,
+"jr": false,
+"ex": "Fred’s fraternity does some pretty silly things. I don’t want anything to do with him.",
+"com": "Clearly some of the fraternity members do silly things. However, that doesn’t mean Fred is the culprit."
+},
+{
+"sec": "E",
+"head": "Examples of No Technique rather than Division",
+"ans": 0,
+"jr": false,
+"ex": "Regina Downsey should be a wonderful accounting manager for us. She has had ten years experience with the Arthur Anderson Company; she managed a staff of 20 people for the last three years; her recommendations from her clients are outstanding; and she seemed to fit our personality when we interviewed her. I think we have a winner coming.",
+"com": "Regina was with a successful firm. But her record shows that she made important contributions to that success."
+},
+{
+"sec": "E",
+"head": "Examples of No Technique rather than Division",
+"ans": 0,
+"jr": false,
+"ex": "Yes, this makeup is just right for me. It complements my skin tones, highlights my eyes, and helps hide some of my bad facial features. And it is from Revlon, the #1 company in the field. I am going to buy it.",
+"com": "The fact that the makeup is from Revlon (presumably a successful company) is just one factor in this person’s decision."
+},
+{
+"sec": "E",
+"head": "Examples of No Technique rather than Division",
+"ans": 0,
+"jr": false,
+"ex": "He was the CEO of Enron during the time when it was embezzling from the employee Retirement Fund to avoid bankruptcy. We shouldn’t hire him to lead our company. Surely we can do better.",
+"com": "As CEO, he either approved the illegal activity or was unaware of it. Either way, he failed as a leader."
+},
+{
+"sec": "E",
+"head": "Examples of Non Sequitur",
+"ans": 8,
+"jr": false,
+"ex": "Mr. Bailey’s car isn’t in his regular parking space. I’ll bet he isn’t coming to work today.",
+"com": "Other explanations for the missing car are possible. Maybe Bailey is at a meeting or his car is in the shop."
+},
+{
+"sec": "E",
+"head": "Examples of Non Sequitur",
+"ans": 8,
+"jr": false,
+"ex": "David has never smoked a cigarette in his life. He must be afraid of contracting cancer.",
+"com": "The speaker jumps to a conclusion that is not warranted by the fact that David has never smoked. Maybe he just doesn’t like the taste of cigarettes or doesn’t want the expense."
+},
+{
+"sec": "E",
+"head": "Examples of No Technique rather than Non Sequitur",
+"ans": 0,
+"jr": false,
+"ex": "As we get older, health care becomes important to us. A trusted doctor can help calm our fears and offer encouragement when sudden aches and pains occur.",
+"com": "“Find a doctor you can trust, especially as you get older” is sound advice."
+}
+]
