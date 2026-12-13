@@ -20,6 +20,7 @@
   var ROBOTIC = /espeak|compact|eloquence|novelty|albert|bad news|bahh|bells|boing|bubbles|cellos|deranged|good news|hysterical|jester|organ|superstar|trinoids|whisper|wobble|zarvox|\bfred\b|junior|ralph|kathy|princess|grandma|grandpa|rocko|shelley|\bflo\b|eddy|reed|sandy/i;
   function quality(v) {
     var n = v.name || "", q = 0;
+    if (/siri/i.test(n)) q += 150;   // Apple keeps Siri voices out of web pages today, but use them if that changes
     if (/natural|neural|premium|enhanced|wavenet|studio|journey/i.test(n)) q += 100;
     if (/online/i.test(n)) q += 40;
     if (/^google/i.test(n)) q += 60;
@@ -37,6 +38,7 @@
   /* The voice chosen in Settings, or the best one available. */
   function pickVoice() {
     var want = (window.Store && Store.settings().voice) || "", list = voices();
+    if (want === "device") return null;   // let the device choose its own default voice
     for (var i = 0; i < list.length; i++) if (list[i].voiceURI === want || list[i].name === want) return list[i];
     return list[0] || null;
   }

@@ -1,5 +1,5 @@
 /* Offline support: cache the app files, serve from cache, refresh in the background. */
-var CACHE = "propaganda-v4";
+var CACHE = "propaganda-v5";
 var FILES = [
   "./", "index.html", "css/app.css", "manifest.webmanifest",
   "js/data/content.js", "js/store.js", "js/sound.js", "js/speak.js", "js/engine.js", "js/app.js",

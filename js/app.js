@@ -552,6 +552,7 @@
       (list.length
         ? '<label class="small muted" for="voice">Voice</label><select id="voice" class="pick">' +
             '<option value=""' + (s.voice ? "" : " selected") + ">Best available" + (cur && !s.voice ? " (" + esc(cur.name) + ")" : "") + "</option>" +
+            '<option value="device"' + (s.voice === "device" ? " selected" : "") + ">Device default (let the device choose)</option>" +
             list.map(function (v) {
               return '<option value="' + esc(v.voiceURI) + '"' + (s.voice === v.voiceURI ? " selected" : "") + ">" + (Speak.natural(v) ? "✨ " : "") + esc(v.name) + " (" + esc(v.lang) + ")</option>";
             }).join("") + "</select>" +
@@ -564,6 +565,7 @@
       '<p class="small" id="voiceNote" role="status" style="color:var(--accent-2-text);margin:8px 0 0"></p>' +
       '<details style="margin-top:6px"><summary>Want a less robotic voice?</summary><div class="small">' +
         "<p>The voice comes from your device, and most devices can download much better ones for free. After downloading, close and reopen this app, then pick the new voice above.</p>" +
+        "<p><b>Siri voices</b> (like Siri Voice 4) can't be used here: Apple lets only its own features use them, not web pages. The <i>Premium</i> voices below sound almost as good.</p>" +
         '<ul class="facts">' +
           "<li><b>iPhone or iPad:</b> Settings &rarr; Accessibility &rarr; Read &amp; Speak &rarr; Voices &rarr; English. Tap a voice, such as Ava, Zoe or Evan, then tap the download (cloud) button next to its <i>Enhanced</i> or <i>Premium</i> version. These are big downloads (100&nbsp;MB or more), so use Wi-Fi. On iOS/iPadOS 18 or earlier, <i>Read &amp; Speak</i> is called <i>Spoken Content</i>.</li>" +
           "<li><b>Mac:</b> System Settings &rarr; Accessibility &rarr; Read &amp; Speak. Click the &#9432; button next to <i>System voice</i>, choose English, and click an <i>Enhanced</i> or <i>Premium</i> voice to download it. Safari uses it. (On macOS 15 or earlier, this is under <i>Spoken Content</i>.)</li>" +
