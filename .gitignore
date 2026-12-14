@@ -1,2 +1,3 @@
 tools/audio/check.json
 tools/audio/heard.json
+__pycache__/
